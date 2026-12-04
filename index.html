@@ -1653,11 +1653,96 @@ article.case .case__act .btn.solid{will-change:transform}
  .rxshot__chip.c3{left:auto;right:5%;bottom:6%}
  .rxshot__desk>i{height:3.4cqw}.rxshot__desk>i em{display:none}
 }
+/* ---------- more work: tag + project pages ---------- */
+.sp-card .sp-tag{display:inline-block;margin-top:12px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.sp-card .sp-tag+h4{margin-top:4px}
+.pp{padding:clamp(28px,5vw,64px) 0 clamp(60px,8vw,110px);max-width:1080px}
+.pp .back{display:inline-block;color:var(--mute);text-decoration:none;font-size:14px;margin-bottom:28px}.pp .back:hover{color:var(--ink)}
+.pp__h small{color:var(--soft);font-size:14px}.pp__h h1{font-family:"Bricolage Grotesque",Inter,sans-serif;font-size:clamp(40px,6vw,76px);line-height:1;letter-spacing:-.03em;margin:10px 0 28px;font-weight:600}
+.pp__im{aspect-ratio:16/8;border-radius:20px;background:var(--c);display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,22px);overflow:hidden;position:relative}
+.pp__im .ph{width:clamp(90px,15%,170px);border-width:5px;border-radius:22px}
+.pp__im span{position:absolute;left:24px;top:18px;font:600 clamp(20px,2.4vw,30px) "Bricolage Grotesque",sans-serif;color:#fff;opacity:.92}
+.pp__soon{margin-top:clamp(32px,4vw,52px);padding:clamp(22px,3vw,36px);border:1px solid var(--line);border-radius:18px;max-width:760px}
+.pp__soon h2{font-size:clamp(22px,2.4vw,28px);margin:0 0 10px;letter-spacing:-.01em}.pp__soon p{color:var(--mute);margin:0 0 22px;line-height:1.6}
+.pp__act{display:flex;flex-wrap:wrap;gap:10px}
+.pp__more{margin-top:clamp(44px,6vw,72px)}.pp__more h2{font-size:clamp(20px,2vw,24px);margin:0 0 14px}
+.pp__more .mw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) 20px;gap:16px;align-items:center;padding:18px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.pp__more .mw span{font-weight:500;font-size:clamp(16px,1.6vw,20px)}.pp__more .mw small{color:var(--mute);font-size:14px}.pp__more .mw i{font-style:normal;color:var(--soft);transition:transform .3s var(--ee)}
+.pp__more .mw:hover i{transform:translateX(4px);color:var(--ink)}
+@media(max-width:640px){.pp__more .mw{grid-template-columns:minmax(0,1fr) 20px}.pp__more .mw small{display:none}.pp__im{aspect-ratio:4/3}}
+/* ---------- RocX design system ---------- */
+.rxds{--primary:#007A5C;--on-primary:#fff;--primary-soft:#E6FAF4;font-family:"Plus Jakarta Sans",Inter,sans-serif}
+.rxds code{font:500 12px ui-monospace,Menlo,monospace}
+.rxds__pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 8px}
+.rxds__pr>div{border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;background:var(--card)}
+.rxds__pr b{font-size:16px}.rxds__pr p{margin:8px 0 0;color:var(--mute);font-size:14px;line-height:1.55}
+.rxds__grp{margin:0 0 22px}.rxds__grp h4{margin:0 0 10px;font-size:13px;font-weight:600;color:var(--soft);letter-spacing:.02em}
+.sws{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.sw{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--card);display:grid;gap:3px}
+.sw i{height:54px;border-radius:8px;margin-bottom:6px;box-shadow:inset 0 0 0 1px rgb(0 0 0/.08)}
+.sw i[style*="var"]{background:linear-gradient(135deg,#007A5C 0 33%,#FFDA00 33% 66%,#2B4FD8 66%)!important}
+.sw b{font-size:13px}.sw code{color:var(--mute)}.sw small{color:var(--soft);font-size:12px;line-height:1.35}
+.ty{display:grid;gap:0;border:1px solid var(--line);border-radius:14px;background:#fff;color:#0C0E0F;overflow:hidden}
+.ty>div{display:grid;grid-template-columns:170px 1fr;align-items:baseline;gap:16px;padding:14px 18px;border-top:1px solid #EDF0F1}.ty>div:first-child{border-top:0}
+.ty small{color:#5B6670;font-size:12px}
+.spc{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.spc p{margin:0;color:var(--mute);font-size:14px;max-width:520px}
+.sp4s{display:flex;align-items:flex-end;gap:8px}.sp4s span{display:block;height:36px;background:#00CE9F;border-radius:3px}
+.cmp-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cp{background:#fff;color:#0C0E0F;border:1px solid var(--line);border-radius:14px;padding:18px}.cp.wide{grid-column:1/-1}
+.cp h5{margin:0 0 12px;font-size:12px;font-weight:600;color:#5B6670;letter-spacing:.04em;text-transform:uppercase}
+.cp p{margin:12px 0 0;color:#5B6670;font-size:13px}.cp .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.rxds .b{font:600 14px "Plus Jakarta Sans",Inter,sans-serif;border-radius:8px;padding:11px 18px;border:1px solid transparent;cursor:pointer;transition:filter .2s,transform .2s}
+.rxds .b.sm{padding:7px 12px;font-size:13px}
+.rxds .b.pri{background:var(--primary);color:var(--on-primary)}.rxds .b.pri:hover{filter:brightness(.94)}.rxds .b.pri:disabled{background:#EDF0F1;color:#9AA4AB;cursor:not-allowed}
+.rxds .b.sec{background:#fff;color:#0C0E0F;border-color:#0C0E0F}.rxds .b.ter{background:transparent;color:#0C0E0F;text-decoration:underline;text-underline-offset:3px;padding-inline:6px}
+.rxds .b.dng{background:#fff;color:#D92D20;border-color:#F1B5AF}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:4px 10px 4px 8px;border-radius:999px;white-space:nowrap}
+.st::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.st.ok{color:#0E7A3D;background:#E3F6EA}.st.pe{color:#8A5A00;background:#FFF1D6}.st.no{color:#B42318;background:#FDE8E6}.st.up{color:#1F5A99;background:#E5EFFA}
+.in{display:grid;gap:6px;font-size:13px;font-weight:500;margin-top:6px}.in+.in{margin-top:14px}
+.in input{font:14px "Plus Jakarta Sans",Inter,sans-serif;border:1px solid #C4CCD0;border-radius:8px;padding:10px 12px;color:#0C0E0F;background:#fff}
+.in.er input{border-color:#D92D20}.in em{font-style:normal;color:#B42318;font-size:12px}
+.sp4{list-style:none;display:flex;gap:6px;padding:0;margin:4px 0 0;counter-reset:s;flex-wrap:wrap}
+.sp4 li{counter-increment:s;display:flex;align-items:center;gap:6px;font-size:13px;color:#9AA4AB}
+.sp4 li::before{content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:10px;font-weight:700;background:#EDF0F1;color:#5B6670}
+.sp4 li+li::after{order:-1;content:"→";margin-right:4px;color:#C4CCD0}
+.sp4 li.d{color:#0C0E0F}.sp4 li.d::before{background:#0C0E0F;color:#fff}.sp4 li.on{color:#0C0E0F;font-weight:600}.sp4 li.on::before{background:var(--primary);color:var(--on-primary)}
+.ton{display:flex;align-items:center;gap:14px}.ton button{width:36px;height:36px;border-radius:8px;border:0;background:var(--primary);color:var(--on-primary);font-size:20px;cursor:pointer}
+.ton b{display:grid;justify-items:center;font-size:32px;font-weight:700;letter-spacing:-.02em;background:#EDF0F1;border-radius:10px;padding:8px 22px;font-variant-numeric:tabular-nums}.ton small{font-size:11px;font-weight:500;color:#5B6670;letter-spacing:0}
+.pc-row{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px;align-items:start}
+.pc{border-radius:12px;overflow:hidden;border:1px solid #EDF0F1}.pc__im{height:110px;background:linear-gradient(135deg,#1f6f54,#5fbf8f 60%,#d9b65a)}
+.pc__b{padding:12px;display:grid;gap:5px}.pc__b b{font-size:15px}.pc__b small{font-size:11px;color:#5B6670}.pc__p span{font-size:20px;font-weight:700}.pc__p em{font-style:normal;font-size:12px;color:#5B6670;margin-left:4px}
+.bar{height:6px;border-radius:9px;background:#EDF0F1;overflow:hidden}.bar i{display:block;height:100%;background:#00CE9F}
+.tr{border:1px solid #EDF0F1;border-radius:12px;overflow:hidden;font-size:13px;font-variant-numeric:tabular-nums}
+.tr__h,.tr__r{display:grid;grid-template-columns:1.1fr 1.4fr .6fr .8fr .9fr;gap:10px;padding:11px 14px;align-items:center}
+.tr__h{background:#F6F8F8;font-size:12px;font-weight:600;color:#5B6670}.tr__r{border-top:1px solid #EDF0F1}
+.thm{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}
+.thm__bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}.thm__bar>span{font-size:13px;color:var(--soft);margin-right:4px}
+.thm__bar button{font:500 13px Inter,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.thm__bar button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.thm__app{display:grid;grid-template-columns:170px minmax(0,1fr);background:#EDF0F1;border-radius:12px;overflow:hidden;color:#0C0E0F;min-height:260px}
+.thm__app aside{background:#fff;padding:16px 12px;display:grid;align-content:start;gap:4px;border-right:1px solid #E2E6E8}
+.thm__app aside .lg{height:22px;width:70%;border-radius:6px;background:var(--primary);margin:0 0 16px 6px;transition:background .3s}
+.thm__app aside span{font-size:13px;padding:9px 10px;border-radius:8px}.thm__app aside span.on{background:var(--primary-soft);font-weight:600;transition:background .3s}
+.thm__app main{padding:18px;display:grid;gap:14px;align-content:start}
+.thm__app .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.thm__app .hd b{font-size:20px}.thm__app .hd small{font-size:12px;color:#5B6670}
+.thm__app .kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.thm__app .kp div{background:#fff;border-radius:10px;padding:12px;display:grid;gap:2px}
+.thm__app .kp b{font-size:18px;font-variant-numeric:tabular-nums}.thm__app .kp small{font-size:12px;color:#5B6670}
+.thm__app .ac{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;border-radius:10px;padding:12px}
+.thm__app .tchip{font-size:12px;padding:6px 12px;border-radius:999px;border:1px solid #C4CCD0;transition:background .3s}
+.thm__app .tchip.on{background:var(--primary-soft);border-color:var(--primary)}.thm__app .ac .b{margin-left:auto;transition:background .3s,color .3s}
+.thm__n{margin:12px 2px 0;color:var(--mute);font-size:13px}
+@media(max-width:820px){.rxds__pr,.cmp-g{grid-template-columns:1fr}.pc-row{grid-template-columns:1fr}.ty>div{grid-template-columns:1fr;gap:4px}
+ .thm__app{grid-template-columns:1fr}.thm__app aside{display:none}.tr__h,.tr__r{grid-template-columns:1fr 1fr .8fr}.tr__h span:nth-child(2),.tr__r span:nth-child(2),.tr__h span:nth-child(4),.tr__r span:nth-child(4){display:none}}
+
+.rxds .sp4s{display:flex!important;flex-direction:row!important;align-items:flex-end}.rxds .sp4s span{flex:none!important;display:block!important;margin:0!important}
+.sw small{font:400 12px/1.35 Inter,sans-serif}
+.thm__app .tchip{color:#0C0E0F;background:#fff}
 
 </style>
 </head><body data-page="home"><header class="nav">
  <div class="wrap nav__in">
-  <ul class="nav__links"><li class="nav__glider" aria-hidden="true"></li><li><a class="nav__link" data-k="H" href="#top"><kbd>H</kbd><span>Home</span></a></li><li><a class="nav__link" data-k="W" href="#work"><kbd>W</kbd><span>Work</span></a></li><li><a class="nav__link" data-k="S" href="#side-projects"><kbd>S</kbd><span>Side projects</span></a></li><li><a class="nav__link" data-k="A" href="#about"><kbd>A</kbd><span>About</span></a></li></ul>
+  <ul class="nav__links"><li class="nav__glider" aria-hidden="true"></li><li><a class="nav__link" data-k="H" href="#top"><kbd>H</kbd><span>Home</span></a></li><li><a class="nav__link" data-k="W" href="#work"><kbd>W</kbd><span>Work</span></a></li><li><a class="nav__link" data-k="S" href="#side-projects"><kbd>S</kbd><span>More work</span></a></li><li><a class="nav__link" data-k="A" href="#about"><kbd>A</kbd><span>About</span></a></li></ul>
   <div class="nav__menu"><button class="btn ghost" id="openMenu" aria-controls="sheet"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 8h16M4 16h16"/></svg>Menu</button></div>
   <span class="nav__div d"></span>
   <button class="tog" id="tog" type="button" aria-label="Dark theme"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></i></button>
@@ -1669,7 +1754,7 @@ article.case .case__act .btn.solid{will-change:transform}
  </div>
  
 </header>
-<nav id="sheet" aria-label="Menu"><div><button class="btn ghost" id="closeMenu">✕ Close</button></div><ol><li><a href="#top"><small>01</small>Home</a></li><li><a href="#work"><small>02</small>Work</a></li><li><a href="#side-projects"><small>03</small>Side projects</a></li><li><a href="#about"><small>04</small>About</a></li><li><a href="#work-with-me"><small>05</small>Work with me</a></li></ol></nav>
+<nav id="sheet" aria-label="Menu"><div><button class="btn ghost" id="closeMenu">✕ Close</button></div><ol><li><a href="#top"><small>01</small>Home</a></li><li><a href="#work"><small>02</small>Work</a></li><li><a href="#side-projects"><small>03</small>More work</a></li><li><a href="#about"><small>04</small>About</a></li><li><a href="#work-with-me"><small>05</small>Work with me</a></li></ol></nav>
 <main>
 <section class="wrap hero hero--pic" id="top">
  <figure class="hero__me" id="heroMe" aria-hidden="true"><div class="me__in"><img src="assets/me.webp" alt="" width="1310" height="1332" fetchpriority="high"><img class="me__lt" src="assets/me.webp" alt="" width="1310" height="1332"></div></figure>
@@ -1685,11 +1770,10 @@ article.case .case__act .btn.solid{will-change:transform}
 
 <section class="sec" id="work">
  <div class="wrap">
-  <div class="sec-h"><h2>Selected work</h2><small>04 case studies</small></div>
-  <p class="draft" style="margin:-14px 0 22px">Case study 03 still uses dummy content</p>
+  <div class="sec-h"><h2>Selected work</h2><small>03 case studies</small></div>
   <article class="case">
   <div class="case__info">
-   <div class="case__top"><span>01 / 04</span><span class="pill">12 min read</span></div>
+   <div class="case__top"><span>01 / 03</span><span class="pill">12 min read</span></div>
    <h3 style="view-transition-name:vt-title-truestrike">TrueStrike</h3><p class="tag">Turning a connected padel concept into one product ecosystem</p>
    <div class="stat" data-count="150" data-pre="" data-suf="+" data-dec="0">150+</div><div class="stat-l">screens across player, coach and admin</div>
    <dl class="kv"><dt>Company</dt><dd>Troon Technologies</dd><dt>Year</dt><dd>2025</dd><dt>Category</dt><dd>SportsTech · IoT · Mobile &amp; Web</dd></dl>
@@ -1707,7 +1791,7 @@ article.case .case__act .btn.solid{will-change:transform}
 </div></a>
  </article><article class="case">
   <div class="case__info">
-   <div class="case__top"><span>02 / 04</span><span class="pill">8 min read</span></div>
+   <div class="case__top"><span>02 / 03</span><span class="pill">8 min read</span></div>
    <h3 style="view-transition-name:vt-title-credential-ez">CredentialEZ</h3><p class="tag">A specialty-first credentials workspace for U.S. healthcare providers</p>
    <div class="stat" data-count="384" data-pre="" data-suf="" data-dec="0">384</div><div class="stat-l">high-fidelity screens across web, mobile web and admin</div>
    <dl class="kv"><dt>Company</dt><dd>Troon Technologies</dd><dt>Year</dt><dd>2025</dd><dt>Category</dt><dd>HealthTech · SaaS · Web &amp; Admin</dd></dl>
@@ -1725,7 +1809,7 @@ article.case .case__act .btn.solid{will-change:transform}
 </div></a>
  </article><article class="case">
   <div class="case__info">
-   <div class="case__top"><span>03 / 04</span><span class="pill">9 min read</span></div>
+   <div class="case__top"><span>03 / 03</span><span class="pill">9 min read</span></div>
    <h3 style="view-transition-name:vt-title-rocx">RocX</h3><p class="tag">A carbon inset platform for enterprises and their suppliers</p>
    <div class="stat" data-count="170" data-pre="" data-suf="+" data-dec="0">170+</div><div class="stat-l">MVP screens across three portals</div>
    <dl class="kv"><dt>Company</dt><dd>Troon Technologies</dd><dt>Year</dt><dd>2024</dd><dt>Category</dt><dd>ClimateTech · B2B SaaS · Web</dd></dl>
@@ -1741,23 +1825,14 @@ article.case .case__act .btn.solid{will-change:transform}
  <div class="rxshot__chip c3 L4"><em class="ic ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></em><span><b>Transaction approved</b>Green Food Bank · 250 t</span></div>
  <div class="rxshot__chip c4 L3"><em class="ic leaf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"/><path d="M5 19l8-8"/></svg></em><span><b>SDG 7 · 11 · 13</b>Affordable energy, climate action</span></div>
 </div></a>
- </article><article class="case">
-  <div class="case__info">
-   <div class="case__top"><span>04 / 04</span><span class="pill">9 min read</span></div>
-   <h3 style="view-transition-name:vt-title-design-system">One system, seven products</h3><p class="tag">A token-based design system for white-label products</p>
-   <div class="stat" data-count="7" data-pre="" data-suf="" data-dec="0">7</div><div class="stat-l">white-label products on one system</div>
-   <dl class="kv"><dt>Company</dt><dd>Troon Technologies</dd><dt>Year</dt><dd>2022–Present</dd><dt>Category</dt><dd>Design Systems · White-label · Tokens</dd></dl>
-   <div class="case__act"><a class="btn solid" href="work/design-system.html">View case study <span class="arr">→</span></a><a class="sum" href="work/design-system.html#summary">✦ 2-min summary</a></div>
-  </div>
-  <a class="case__img" style=";view-transition-name:vt-media-design-system" href="work/design-system.html" aria-label="One system, seven products case study"><div class="tok"><div style="background:#141413"></div><div style="background:#5b5a55"></div><div style="background:#d8d6cf"></div><div style="background:var(--acc)"></div><div class="chip"><i></i>color.action.primary</div><div class="chip"><i style="background:#5bbf7a"></i>color.status.success</div><div style="grid-column:span 3;background:var(--card);border:1px solid var(--line)"></div><div style="background:#e0457b"></div><div class="chip"><i style="border-radius:50%"></i>radius.full</div><div class="chip"><i style="background:#f2643d"></i>space.4 · 16px</div></div><span class="figma">Placeholder · replace with Figma export</span></a>
  </article>
  </div>
 </section>
 
 <section class="sec" id="side-projects" style="padding-top:0">
- <div class="wrap sec-h"><div><h2>Side projects</h2><p>More products I've designed for, across FinTech, Web3, real estate, health and education.</p></div>
+ <div class="wrap sec-h"><div><h2>More work</h2><p>Other products I've designed for, across FinTech, Web3, real estate, health and education. More case studies are on the way.</p></div>
   <div class="arrows"><button id="rPrev" aria-label="Previous">←</button><button id="rNext" aria-label="Next">→</button></div></div>
- <div class="rail" id="rail" tabindex="0" aria-label="Side projects"><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#2f6bff"><span>TrueStrike</span><div class="ph" style="--c:#2f6bff;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#2f6bff;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>TrueStrike ↗</h4><p>Product design · Troon · 2022–Now</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#13a36f"><span>Sovera</span><div class="ph" style="--c:#13a36f;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#13a36f;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>Sovera ↗</h4><p>Product design · Troon · 2022–Now</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#f2643d"><span>Rocx</span><div class="ph" style="--c:#f2643d;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#f2643d;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>Rocx ↗</h4><p>Product design · Troon · 2022–Now</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#0f8b8d"><span>GRT</span><div class="ph" style="--c:#0f8b8d;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#0f8b8d;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>GRT ↗</h4><p>Product design · Troon · 2022–Now</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#3aa0d8"><span>H3 Home Health Hub</span><div class="ph" style="--c:#3aa0d8;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#3aa0d8;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>H3 Home Health Hub ↗</h4><p>Healthcare product · Troon · 2022–Now</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#2b2b2b"><span>LGND.Art</span><div class="ph" style="--c:#2b2b2b;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#2b2b2b;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>LGND.Art ↗</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#1d6e5a"><span>Vesta Equity</span><div class="ph" style="--c:#1d6e5a;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#1d6e5a;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>Vesta Equity ↗</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#b5523b"><span>Bricktrade</span><div class="ph" style="--c:#b5523b;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#b5523b;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>Bricktrade ↗</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#4c9a2a"><span>My Remedy App</span><div class="ph" style="--c:#4c9a2a;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#4c9a2a;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>My Remedy App ↗</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#e98b2a"><span>Bloomly</span><div class="ph" style="--c:#e98b2a;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#e98b2a;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>Bloomly ↗</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#2f8fd4"><span>Learnpad by Gains</span><div class="ph" style="--c:#2f8fd4;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#2f8fd4;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>Learnpad by Gains ↗</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#335c9e"><span>Riskshark</span><div class="ph" style="--c:#335c9e;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#335c9e;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>Riskshark ↗</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="https://www.behance.net/imranjamshed"><div class="im" style="--c:#c0392b"><span>IMSA</span><div class="ph" style="--c:#c0392b;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#c0392b;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><h4>IMSA ↗</h4><p>UX/UI · Troon · 2019–21</p></a></div>
+ <div class="rail" id="rail" tabindex="0" aria-label="More work"><a class="sp-card" href="work/design-system.html"><div class="im" style="--c:#2f6bff"><span>One system, seven products</span><div class="ph" style="--c:#2f6bff;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#2f6bff;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Case study</small><h4>One system, seven products →</h4><p>A token-based design system for white-label products</p></a><a class="sp-card" href="work/p-sovera.html"><div class="im" style="--c:#13a36f"><span>Sovera</span><div class="ph" style="--c:#13a36f;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#13a36f;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>Sovera →</h4><p>Product design · Troon · 2022–Now</p></a><a class="sp-card" href="work/p-grt.html"><div class="im" style="--c:#0f8b8d"><span>GRT</span><div class="ph" style="--c:#0f8b8d;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#0f8b8d;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>GRT →</h4><p>Product design · Troon · 2022–Now</p></a><a class="sp-card" href="work/p-h3-home-health-hub.html"><div class="im" style="--c:#3aa0d8"><span>H3 Home Health Hub</span><div class="ph" style="--c:#3aa0d8;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#3aa0d8;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>H3 Home Health Hub →</h4><p>Healthcare product · Troon · 2022–Now</p></a><a class="sp-card" href="work/p-lgnd-art.html"><div class="im" style="--c:#2b2b2b"><span>LGND.Art</span><div class="ph" style="--c:#2b2b2b;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#2b2b2b;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>LGND.Art →</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="work/p-vesta-equity.html"><div class="im" style="--c:#1d6e5a"><span>Vesta Equity</span><div class="ph" style="--c:#1d6e5a;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#1d6e5a;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>Vesta Equity →</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="work/p-bricktrade.html"><div class="im" style="--c:#b5523b"><span>Bricktrade</span><div class="ph" style="--c:#b5523b;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#b5523b;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>Bricktrade →</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="work/p-my-remedy-app.html"><div class="im" style="--c:#4c9a2a"><span>My Remedy App</span><div class="ph" style="--c:#4c9a2a;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#4c9a2a;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>My Remedy App →</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="work/p-bloomly.html"><div class="im" style="--c:#e98b2a"><span>Bloomly</span><div class="ph" style="--c:#e98b2a;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#e98b2a;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>Bloomly →</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="work/p-learnpad-by-gains.html"><div class="im" style="--c:#2f8fd4"><span>Learnpad by Gains</span><div class="ph" style="--c:#2f8fd4;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#2f8fd4;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>Learnpad by Gains →</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="work/p-riskshark.html"><div class="im" style="--c:#335c9e"><span>Riskshark</span><div class="ph" style="--c:#335c9e;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#335c9e;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>Riskshark →</h4><p>UX/UI · Troon · 2019–21</p></a><a class="sp-card" href="work/p-imsa.html"><div class="im" style="--c:#c0392b"><span>IMSA</span><div class="ph" style="--c:#c0392b;--y:10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div><div class="ph" style="--c:#c0392b;--y:-10px"><b></b><i></i><i></i><u></u><s><em></em><em></em></s></div></div><small class="sp-tag">Project</small><h4>IMSA →</h4><p>UX/UI · Troon · 2019–21</p></a></div>
 </section>
 
 <section class="sec wrap" id="about">
