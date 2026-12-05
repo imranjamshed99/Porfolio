@@ -1789,3 +1789,18 @@ article.case .case__act .btn.solid{will-change:transform}
 @media(max-width:640px){.notes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(clamp(18px,3.4vw,48px)*-1);padding:2px clamp(18px,3.4vw,48px) 8px;scroll-padding-inline:clamp(18px,3.4vw,48px);scrollbar-width:none}
  .notes::-webkit-scrollbar{display:none}.note{flex:0 0 84%;scroll-snap-align:start;min-height:0;padding:20px}.note--f{flex-basis:88%;padding:22px}
  .note--f .note__t{font-size:26px}.notes__follow span{font-size:13px}}
+/* ---------- footer email: hover tooltip, click to copy ---------- */
+.mail-cp{position:relative;display:inline-flex;align-items:center;gap:12px;padding:0;margin:0;border:0;background:none;color:var(--ink);cursor:pointer;
+ font:inherit;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em;line-height:1.2;text-align:left;--mc:#DDF74F}
+:root[data-ij=light] .mail-cp{--mc:#4f7a00}
+.mail-cp__t{word-break:break-all;transition:color .2s}
+.mail-cp__i{flex:none;width:.72em;height:.72em;color:var(--soft);transition:color .2s,transform .25s var(--ee)}
+.mail-cp:hover .mail-cp__t,.mail-cp:focus-visible .mail-cp__t,.mail-cp.is-copied .mail-cp__t{color:var(--mc)}
+.mail-cp:hover .mail-cp__i,.mail-cp:focus-visible .mail-cp__i,.mail-cp.is-copied .mail-cp__i{color:var(--mc);transform:translateY(-1px)}
+.mail-cp:focus-visible{outline:2px solid var(--mc);outline-offset:6px;border-radius:6px}
+.mail-cp__tip{position:absolute;left:0;bottom:calc(100% + 10px);font:600 12px/1 Inter,sans-serif;letter-spacing:0;white-space:nowrap;color:#141413;background:#DDF74F;
+ padding:7px 10px;border-radius:8px;opacity:0;transform:translateY(4px);pointer-events:none;transition:opacity .18s,transform .22s var(--ee)}
+.mail-cp__tip::after{content:"";position:absolute;left:16px;top:100%;border:5px solid transparent;border-top-color:#DDF74F}
+.mail-cp:hover .mail-cp__tip,.mail-cp:focus-visible .mail-cp__tip,.mail-cp.is-copied .mail-cp__tip{opacity:1;transform:none}
+@media(hover:none){.mail-cp:not(.is-copied) .mail-cp__tip{opacity:0}}
+.cg>div{min-width:0}.cg .els{min-height:clamp(24px,2.64vw,34px);align-items:center}
