@@ -1872,42 +1872,46 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 
 /* ---------- Vesta Equity ---------- */
 .veshot{position:absolute;inset:0;z-index:1;overflow:hidden;container-type:inline-size;font-family:"Source Sans 3",Inter,sans-serif;color:#3D405B;
- background:linear-gradient(160deg,#F7F4E8 0%,#F1E9DA 100%)}
-.veshot::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgb(61 64 91/.045) 0 1px,transparent 1px 8cqw);pointer-events:none}
-.veshot__sun{position:absolute;width:52%;aspect-ratio:1;right:-12%;top:-30%;border-radius:50%;background:radial-gradient(circle at 40% 60%,#EEBC6D 0,#E5A58A 45%,#DB6443 100%);opacity:.9}
+ background:radial-gradient(70% 80% at 88% 0%,#5a4f6e 0,transparent 60%),radial-gradient(60% 70% at 0% 100%,#2c2f46 0,transparent 65%),linear-gradient(150deg,#3D405B 0%,#24263a 100%)}
+.veshot__glow{position:absolute;width:46%;aspect-ratio:1;right:-8%;top:-24%;border-radius:50%;background:#DB6443;filter:blur(80px);opacity:.32}
+.veshot__glow.g2{left:-10%;right:auto;top:auto;bottom:-30%;background:#EEBC6D;opacity:.18}
 .veshot__logo{position:absolute;left:5.5%;top:8%;width:15%;z-index:3}
-.veshot__list{position:absolute;left:5.5%;top:21%;width:60%;border-radius:1cqw;overflow:hidden;background:#fff;z-index:1;box-shadow:0 0 0 1px rgb(61 64 91/.08),0 30px 60px -30px rgb(61 64 91/.45)}
-.veshot__list>i{display:flex;gap:.45cqw;align-items:center;height:2.2cqw;padding:0 .9cqw;background:#f6f4ef;border-bottom:1px solid #ebe7de}
-.veshot__list>i b{width:.72cqw;height:.72cqw;border-radius:50%;background:#e6e2da}
-.veshot__list>i em{flex:1;max-width:50%;margin:0 auto;height:1.3cqw;border-radius:.5cqw;background:#ebe7de;font:500 .8cqw Inter,sans-serif;color:#6b6d80;display:grid;place-items:center;font-style:normal}
-.veshot__list img{display:block;width:100%;aspect-ratio:1262/760;object-fit:cover;object-position:top}
-.veshot__offer{position:absolute;right:6%;top:13%;width:27%;aspect-ratio:592/860;border-radius:1.2cqw;overflow:hidden;z-index:2;transform:rotate(2.5deg);background:#fff;
- box-shadow:0 0 0 1px rgb(61 64 91/.08),0 40px 70px -30px rgb(61 64 91/.6)}
-.veshot__offer img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-.veshot__eq{position:absolute;left:5.5%;bottom:7%;width:34%;z-index:3;background:#3D405B;color:rgb(255 255 255/.75);border-radius:1.4cqw;padding:1.4cqw 1.6cqw;box-shadow:0 24px 44px -20px rgb(61 64 91/.7);font-size:1.2cqw}
-.veshot__eq small{display:block;font-size:1cqw;letter-spacing:.08em;text-transform:uppercase;color:#EEBC6D;font-weight:700;margin-bottom:.8cqw}
-.veshot__eq .bar{display:flex;height:1.4cqw;border-radius:.5cqw;overflow:hidden}
-.veshot__eq .bar .k{width:70%;background:#8B8FB5}.veshot__eq .bar .a{width:28%;background:#EEBC6D}.veshot__eq .bar .s{width:2%;background:#DB6443}
-.veshot__eq .lg{margin-top:.8cqw;white-space:nowrap}.veshot__eq .lg b{color:#fff;font-size:1.5cqw;margin-left:.6cqw}.veshot__eq .lg b:first-child{margin-left:0}
-.veshot__chip{position:absolute;right:8%;bottom:9%;z-index:4;display:flex;align-items:center;gap:.9cqw;background:#fff;border-radius:1.4cqw;padding:1cqw 1.3cqw;
- box-shadow:0 18px 34px -16px rgb(61 64 91/.55);font-size:1.3cqw;line-height:1.25;white-space:nowrap;color:#6b6d80;animation:czfloat 5.5s ease-in-out infinite}
+.veshot__desk{position:absolute;border-radius:1cqw;overflow:hidden;background:#fff;z-index:1}
+.veshot__desk>i{display:flex;gap:.45cqw;align-items:center;height:2.2cqw;padding:0 .9cqw;background:#f3f1ec;border-bottom:1px solid #e6e2da}
+.veshot__desk>i b{width:.72cqw;height:.72cqw;border-radius:50%;background:#ff5f57}.veshot__desk>i b:nth-child(2){background:#febc2e}.veshot__desk>i b:nth-child(3){background:#28c840}
+.veshot__desk>i em{flex:1;max-width:46%;margin:0 auto;height:1.3cqw;border-radius:.5cqw;background:#e6e2da;font:500 .8cqw Inter,sans-serif;color:#6b6d80;display:grid;place-items:center;font-style:normal}
+.veshot__desk img{display:block;width:100%;aspect-ratio:1366/950;object-fit:cover;object-position:top}
+.veshot__desk.a{left:5%;top:22%;width:58%;box-shadow:0 0 0 1px rgb(255 255 255/.06),0 40px 80px -30px rgb(0 0 0/.7)}
+.veshot__desk.b{left:47%;top:12%;width:50%;z-index:2;transform:perspective(1800px) rotateY(-14deg) rotateX(6deg);transform-origin:0 50%;box-shadow:0 0 0 1px rgb(255 255 255/.08),-30px 50px 90px -30px rgb(0 0 0/.75)}
+.veshot__chip{position:absolute;z-index:4;display:flex;align-items:center;gap:.9cqw;background:rgb(255 255 255/.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:1.4cqw;
+ padding:1cqw 1.3cqw;box-shadow:0 1px 0 rgb(255 255 255/.8) inset,0 18px 34px -16px rgb(0 0 0/.55);font-size:1.3cqw;line-height:1.25;white-space:nowrap;color:#6b6d80}
 .veshot__chip span b{display:block;color:#3D405B;font-weight:700;font-size:1.4cqw}
-.veshot__chip .ic{width:2.8cqw;height:2.8cqw;flex:none;border-radius:.9cqw;display:grid;place-items:center;color:#fff;font-style:normal;background:#C2502F}
+.veshot__chip .ic{width:2.8cqw;height:2.8cqw;flex:none;border-radius:.9cqw;display:grid;place-items:center;color:#fff;font-style:normal}
 .veshot__chip .ic svg{width:56%;height:56%}
+.veshot__chip .ic.pct{background:#C2502F}.veshot__chip .ic.ok{background:#5F797B}.veshot__chip .ic.bk{background:linear-gradient(135deg,#EEBC6D,#C2502F)}
+.veshot__chip.c1{left:5.5%;bottom:9%;flex-direction:column;align-items:flex-start;gap:.15cqw;background:#2a2c40;color:rgb(255 255 255/.72);box-shadow:0 0 0 1px rgb(238 188 109/.3),0 18px 40px -16px rgb(0 0 0/.7)}
+.veshot__chip.c1 small{font-size:1.05cqw;letter-spacing:.08em;text-transform:uppercase;color:#EEBC6D;font-weight:700}
+.veshot__chip.c1 b{font-size:3cqw;color:#fff;font-weight:800;letter-spacing:-.02em;line-height:1.05}.veshot__chip.c1 b span{font-size:1.8cqw;color:#EEBC6D}
+.veshot__chip.c1 em{font-style:normal}
+.veshot__chip.c2{right:5%;top:6%}.veshot__chip.c3{left:36%;bottom:7%}.veshot__chip.c4{right:4%;bottom:22%}
 .veshot .L1,.veshot .L2,.veshot .L3,.veshot .L4{transition:transform .65s var(--ee)}
 @media(hover:hover) and (pointer:fine){
  article.case:hover .veshot .L1{transform:translate3d(calc(var(--px,0)*-6px),calc(var(--py,0)*-6px),0)}
- article.case:hover .veshot .L2{transform:rotate(2.5deg) translate3d(calc(var(--px,0)*-14px),calc(var(--py,0)*-14px),0)}
+ article.case:hover .veshot .L2{transform:perspective(1800px) rotateY(-14deg) rotateX(6deg) translate3d(calc(var(--px,0)*-12px),calc(var(--py,0)*-12px),0)}
  article.case:hover .veshot .L3{transform:translate3d(calc(var(--px,0)*-20px),calc(var(--py,0)*-20px),0)}
+ article.case:hover .veshot .L4{transform:translate3d(calc(var(--px,0)*-26px),calc(var(--py,0)*-26px),0)}
 }
+.veshot__chip.c2{animation:czfloat 5s ease-in-out infinite}.veshot__chip.c3{animation:czfloat 6s ease-in-out .8s infinite}.veshot__chip.c4{animation:czfloat 5.5s ease-in-out 1.6s infinite}
 @media (prefers-reduced-motion:reduce){.veshot__chip{animation:none!important}}
 @media(max-width:640px){
- .veshot__logo{width:24%;top:7%}
- .veshot__list{width:78%;top:19%}
- .veshot__offer{width:40%;top:36%;right:4%}
- .veshot__eq{width:58%;font-size:2.2cqw;padding:2.4cqw 2.6cqw;border-radius:2.4cqw}
- .veshot__eq small{font-size:1.9cqw}.veshot__eq .bar{height:2.4cqw}.veshot__eq .lg b{font-size:2.6cqw}
- .veshot__chip{display:none}
+ .veshot__chip.c2,.veshot__chip.c4{display:none}
+ .veshot__logo{width:22%;top:7%}
+ .veshot__desk.a{left:5%;top:20%;width:80%}
+ .veshot__desk.b{left:28%;top:47%;width:70%}
+ .veshot__chip{font-size:2.6cqw;border-radius:2.4cqw;padding:2cqw 2.4cqw;gap:1.6cqw}
+ .veshot__chip span b{font-size:2.8cqw}.veshot__chip .ic{width:5.4cqw;height:5.4cqw;border-radius:1.6cqw}
+ .veshot__chip.c1 small{font-size:2cqw}.veshot__chip.c1 b{font-size:5.6cqw}.veshot__chip.c1 b span{font-size:3.4cqw}
+ .veshot__chip.c3{left:auto;right:5%;bottom:6%}
 }
 .veq{margin:28px 0 8px;padding:clamp(18px,3vw,32px);border:1px solid var(--line);border-radius:18px;background:var(--panel)}
 .veq__h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-bottom:18px}
@@ -1932,47 +1936,6 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .czdet.ve-sg figure>div{height:auto;padding:0;border-radius:12px}
 .czdet.ve-sg img{width:100%;max-height:none}
 .rxds.ve-ds{font-family:"Source Sans 3",Inter,sans-serif}
-/* RocX cover: isometric stack of the three portals */
-.rxiso__stage{position:absolute;left:30%;top:2%;width:62%;height:96%;perspective:3000px;z-index:1}
-.rxiso__stack{position:absolute;left:18%;top:36%;width:64%;aspect-ratio:1440/1000;transform-style:preserve-3d;transform:rotateX(56deg) rotateZ(-38deg)}
-.rxiso__pl{position:absolute;inset:0;border-radius:1.2cqw;overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgb(255 255 255/.12),-2cqw 3cqw 5cqw rgb(0 0 0/.45);transition:transform .7s var(--ee)}
-.rxiso__pl img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
-.rxiso__pl.p0{transform:translateZ(16cqw)}.rxiso__pl.p1{transform:translateZ(8cqw)}.rxiso__pl.p2{transform:translateZ(0)}
-.rxiso__pl.p1,.rxiso__pl.p2{filter:saturate(.9) brightness(.94)}
-@media(hover:hover) and (pointer:fine){article.case:hover .rxiso__pl.p0{transform:translateZ(20cqw)}article.case:hover .rxiso__pl.p1{transform:translateZ(10cqw)}}
-.rxiso__tag{position:absolute;left:5.5%;z-index:3;display:flex;align-items:center;gap:1cqw;font:500 1.2cqw "Plus Jakarta Sans",Inter,sans-serif;color:rgb(255 255 255/.62);white-space:nowrap}
-.rxiso__tag i{width:1.1cqw;height:1.1cqw;border-radius:50%;flex:none;box-shadow:0 0 0 .5cqw rgb(255 255 255/.06)}
-.rxiso__tag.g i{background:#3ddc84}.rxiso__tag.y i{background:#ffda00}.rxiso__tag.b i{background:#5aa9ff}
-.rxiso__tag b{display:block;color:#fff;font-size:1.6cqw;font-weight:700}
-.rxiso__tag.t0{top:27%}.rxiso__tag.t1{top:39%}.rxiso__tag.t2{top:51%}
-.rxiso__kpi{position:absolute;left:5.5%;bottom:9%;z-index:3;display:flex;flex-direction:column;gap:.2cqw;padding:1.2cqw 1.5cqw;border-radius:1.4cqw;background:#0d1f17;color:rgb(255 255 255/.72);
- box-shadow:0 0 0 1px rgb(61 220 132/.3),0 18px 40px -16px rgb(0 0 0/.7);font:500 1.2cqw "Plus Jakarta Sans",Inter,sans-serif}
-.rxiso__kpi small{font-size:1.05cqw;letter-spacing:.08em;text-transform:uppercase;color:#3ddc84;font-weight:700}
-.rxiso__kpi b{font-size:3cqw;color:#fff;font-weight:800;letter-spacing:-.02em;line-height:1.05}.rxiso__kpi b span{font-size:1.8cqw;color:#3ddc84}
-.rxiso__kpi em{font-style:normal}
-@media(max-width:640px){
- .rxiso__stage{left:30%;width:78%;top:14%}
- .rxiso__tag span{font-size:0}.rxiso__tag span b{font-size:3cqw}
- .rxiso__tag{font-size:2.2cqw}.rxiso__tag b{font-size:2.8cqw}.rxiso__tag i{width:2cqw;height:2cqw}
- .rxiso__tag.t0{top:24%}.rxiso__tag.t1{top:33%}.rxiso__tag.t2{top:42%}
- .rxiso__kpi{font-size:2.2cqw;padding:2.2cqw 2.6cqw}.rxiso__kpi small{font-size:1.9cqw}.rxiso__kpi b{font-size:5.6cqw}.rxiso__kpi b span{font-size:3.4cqw}
-}
-/* CredentialEZ cover: three phones, mobile-first */
-.cztri__ph{position:absolute;top:20%;width:21%;aspect-ratio:375/790;border-radius:3.2cqw;border:.65cqw solid #101030;background:#101030;overflow:hidden;z-index:2;
- box-shadow:0 40px 70px -30px rgb(16 16 48/.55)}
-.cztri__ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:2.5cqw}
-.cztri__ph.p0{left:24%;top:24%;transform:rotate(-6deg)}
-.cztri__ph.p1{left:42%;top:12%;width:23%;z-index:3}
-.cztri__ph.p2{left:62%;top:24%;transform:rotate(6deg)}
-.cztri .czshot__chip.c1{left:5.5%;top:auto;bottom:12%}
-.cztri .czshot__chip.c2{right:5%;top:10%}
-.cztri .czshot__chip.c4{right:4%;bottom:12%}
-@media(hover:hover) and (pointer:fine){
- article.case:hover .cztri .L1{transform:translate3d(calc(var(--px,0)*-8px),calc(var(--py,0)*-8px),0)}
- article.case:hover .cztri .p0.L2{transform:rotate(-6deg) translate3d(calc(var(--px,0)*-14px),calc(var(--py,0)*-14px),0)}
- article.case:hover .cztri .p2.L2{transform:rotate(6deg) translate3d(calc(var(--px,0)*-14px),calc(var(--py,0)*-14px),0)}
-}
-@media(max-width:640px){.cztri__ph{border-width:1cqw;border-radius:4.6cqw}.cztri__ph.p0{left:12%;width:27%}.cztri__ph.p1{left:36%;width:29%}.cztri__ph.p2{left:61%;width:27%}}
 /* Vesta design system */
 .rxds.ve-ds{--primary:#C2502F;--on-primary:#fff;--primary-soft:#FBEAE3}
 .ve-ds .b,.ve-ds .in input{font-family:"Source Sans 3",Inter,sans-serif}.ve-ds .b{font-size:15px}
@@ -2029,12 +1992,15 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
   <ol><li><a href="#overview">Overview</a></li><li><a href="#impact">Impact</a></li><li><a href="#users">Users</a></li><li><a href="#research">Research</a></li><li><a href="#strategy">Product strategy</a></li><li><a href="#architecture">UX architecture</a></li><li><a href="#superadmin">The product</a></li><li><a href="#decisions">Design decisions</a></li><li><a href="#features">Key features</a></li><li><a href="#validation">Outcomes</a></li><li><a href="#design_system">Design system</a></li><li><a href="#reflections">Reflections</a></li></ol></aside>
  <article>
   <header class="cs-h"><img class="lg-l" src="../assets/rocx/logo-light.png" alt="RocX" style="width:170px;margin-bottom:26px"><img class="lg-d" src="../assets/rocx/logo-dark.png" alt="RocX" style="width:170px;margin-bottom:26px"><h1 style="view-transition-name:vt-title-rocx">Designing a carbon inset platform for enterprises and their suppliers</h1><p>RocX lets large companies pre-finance carbon-reduction projects inside their own supply chain, and lets suppliers turn their carbon data into projects they can sell.</p></header>
-  <div class="cs-hero ts stage-r" style="view-transition-name:vt-media-rocx"><div class="rxshot rxiso" aria-hidden="true">
+  <div class="cs-hero ts stage-r" style="view-transition-name:vt-media-rocx"><div class="rxshot" aria-hidden="true">
  <i class="rxshot__glow"></i><i class="rxshot__topo"></i>
  <img class="rxshot__logo" src="../assets/rocx/logo-dark.png" alt="">
- <div class="rxiso__stage"><div class="rxiso__stack"><div class="rxiso__pl p0"><img src="../assets/rocx/sa-dash.webp" alt=""></div><div class="rxiso__pl p1"><img src="../assets/rocx/tn-dash.webp" alt=""></div><div class="rxiso__pl p2"><img src="../assets/rocx/vc-dash.webp" alt=""></div></div></div>
- <div class="rxiso__tag t0 g"><i></i><span><b>Super Admin</b>RocX runs the platform</span></div><div class="rxiso__tag t1 y"><i></i><span><b>Tenant portal</b>Lumen Home buys insets</span></div><div class="rxiso__tag t2 b"><i></i><span><b>VCP portal</b>Stoneway uploads carbon data</span></div>
- <div class="rxiso__kpi"><small>One shared project</small><b>2,000<span> t</span></b><em>carbon inset · $600,000 pre-financed</em></div>
+ <div class="rxshot__desk a L1"><i><b></b><b></b><b></b><em>admin.rocx.io</em></i><img src="../assets/rocx/sa-dash.webp" alt=""></div>
+ <div class="rxshot__desk b L2"><i><b></b><b></b><b></b><em>lumenhome.rocx.io</em></i><img src="../assets/rocx/tn-dash.webp" alt=""></div>
+ <div class="rxshot__chip c1 L3"><small>Carbon inset</small><b>2,000<span> t</span></b><em>$600,000 · pre-financed</em></div>
+ <div class="rxshot__chip c2 L4"><em class="ic up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M6 10l6-6 6 6M5 20h14"/></svg></em><span><b>Carbon data uploaded</b>Stoneway · Kiln Heat Recovery</span></div>
+ <div class="rxshot__chip c3 L4"><em class="ic ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></em><span><b>Transaction approved</b>Green Food Bank · 250 t</span></div>
+ <div class="rxshot__chip c4 L3"><em class="ic leaf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"/><path d="M5 19l8-8"/></svg></em><span><b>SDG 7 · 11 · 13</b>Energy, cities, climate action</span></div>
 </div></div>
   <section class="blk" id="overview"><header class="sh"><small>01</small><h2>Overview</h2></header><div class="row2 first"><h3>Context</h3><div><p>RocX is a B2B climate-tech platform. An enterprise (the tenant) pays in advance for carbon reductions made by its own suppliers, such as a cement plant cutting kiln emissions. This is a carbon <em>inset</em>: the reduction happens inside the buyer's own value chain, unlike an offset bought from anywhere in the world.</p><p><mark class="hl">I was involved from the first discovery call to the MVP</mark>: the FigJam research boards, the product structure, all three portals and the design system.</p><p>Client, partner and company names are changed, and the enterprise client's logo is blurred. In the screens the tenant is called Lumen Home and the supplier Stoneway. All figures are sample data.</p></div></div><div class="row2"><h3>What I owned</h3><div><ul class="own"><li>Discovery: session notes, open questions and scenarios in FigJam</li><li>Roles, product architecture and feature breakdown</li><li>Super Admin console: tenants, VCPs, projects, approvals</li><li>Tenant portal and the 4-step carbon inset purchase</li><li>VCP portal: projects and carbon data upload</li><li>Tenant theming and the design system</li></ul></div></div><div class="meta4"><div><small>Role</small>Product Designer</div><div><small>Year</small>2024</div><div><small>Platforms</small>Super Admin · Tenant · VCP (web)</div><div><small>Company</small>Troon Technologies</div><div><small>Team</small>RocX founders, project manager, front-end and back-end developers</div></div></section><section class="blk" id="impact"><header class="sh"><small>02</small><h2>Challenge, impact &amp; collaboration</h2></header><div class="row2 first"><h3>Challenge</h3><div><p>RocX came to discovery with a Web3 vision: tokenised carbon projects, branded storefronts for each enterprise, and a marketplace for resale. Most sessions ended with more open questions than answers. Who uploads the data? Whose brand will they see? What happens to tonnes nobody buys?</p><p>The job was to turn that into a product an enterprise could actually use to pay for a supplier's carbon reduction, and a structure the developers could build in a first release.</p></div></div><div class="row2"><h3>Impact</h3><div><div class="stats"><div><div class="n">7</div><div class="l">Discovery sessions recorded and broken down in FigJam</div></div><div><div class="n">3</div><div class="l">Portals: Super Admin, tenant and supplier</div></div><div><div class="n">4 steps</div><div class="l">From choosing an industry to an ACH payment</div></div><div><div class="n">170+</div><div class="l">MVP screens, including states and errors</div></div></div><p class="fine">Pre-launch: these describe the designed MVP. How it would be measured is under Outcomes.</p></div></div><div class="row2" data-full><h3>Collaboration</h3><div><p>I joined the discovery calls with the RocX founders, then worked with our project manager on scope and with the developers on what each feature needed behind it.</p><p>The feature breakdown was a shared FigJam board with a Must have, Should have, Nice to have and Investigate legend.</p></div></div></section><section class="blk" id="users" data-full><header class="sh"><small>03 · USERBASE</small><h2>Who I designed for</h2></header><div class="prose"><p>Three groups use the same projects for very different jobs.</p></div><div class="usrs"><div class="usr"><div class="usr__h"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></i><div><b>Super Admin</b><small>The RocX operations team</small></div></div>
               <p class="usr__w">In a console, running the platform for every client.</p><div class="usr__l"><small>NEEDS</small><ul><li>Onboard tenants and suppliers quickly</li><li>Check every payment before it counts</li><li>See revenue and insets across the platform</li></ul></div>
