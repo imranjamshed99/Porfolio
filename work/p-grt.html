@@ -1859,6 +1859,11 @@ html.intro .shutter{display:block;position:fixed;inset:0;z-index:300;pointer-eve
 
 .hero--pic{overflow-x:clip}
 .nl__t{transition:color .2s}.nl:hover .nl__t{color:var(--ink)}
+/* Ways to work: all panels share one cell, so the box keeps the tallest panel's height */
+.ways__ps{display:grid}
+.ways__p{grid-area:1/1;min-width:0}
+.ways__p[hidden]{display:flex!important;visibility:hidden;pointer-events:none}
+.ways__p[hidden]>*{animation:none}
 
 </style>
 </head><body data-page="project"><header class="nav">
