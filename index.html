@@ -1780,23 +1780,27 @@ article.case .case__act .btn.solid{will-change:transform}
  .ask-open body{overflow:hidden}.ask-btn span{display:none}.ask-btn{padding-inline:10px}}
 @media (prefers-reduced-motion:reduce){.ask,.ask__msg,.ask__menu{transition:none;animation:none}.ask__typing i{animation:none}}
 .ask[hidden]{display:none!important}
-/* ---------- Notes on product design ---------- */
+/* ---------- Notes on product design: editorial list, no cards ---------- */
 .notes__follow{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px 8px 10px;transition:color .2s,border-color .2s}
 .notes__follow svg{width:18px;height:18px;color:#0a66c2}.notes__follow:hover{color:var(--ink);border-color:var(--ink)}
-.notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.note{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;
- transition:transform .35s var(--ee),border-color .25s,box-shadow .35s}
-.note:hover{transform:translateY(-3px);border-color:var(--soft);box-shadow:0 24px 50px -30px rgb(0 0 0/.5)}
-.note:focus-visible{outline:2px solid var(--pri);outline-offset:3px}
-.note__m{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--soft)}
-.note__tag{font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:999px;padding:4px 10px;white-space:nowrap}
-.note__t{margin:0;font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:600;font-size:clamp(18px,1.35vw,20px);line-height:1.22;letter-spacing:-.01em;text-wrap:balance}
-.note__x{margin:0;color:var(--mute);font-size:14px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.note__go{margin-top:auto;padding-top:4px;font-size:13px;font-weight:500;color:var(--mute);display:inline-flex;gap:6px;align-items:center}
-.note__go b{display:inline-block;transition:transform .3s var(--ee)}.note:hover .note__go{color:var(--ink)}.note:hover .note__go b{transform:translate(2px,-2px)}
-@media(max-width:1100px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.notes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(clamp(18px,3.4vw,48px)*-1);padding:2px clamp(18px,3.4vw,48px) 8px;scroll-padding-inline:clamp(18px,3.4vw,48px);scrollbar-width:none}
- .notes::-webkit-scrollbar{display:none}.note{flex:0 0 82%;scroll-snap-align:start;padding:20px}}
+.notes{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.notes li{border-bottom:1px solid var(--line)}
+.nl{display:grid;grid-template-columns:150px minmax(0,1fr) auto 28px;gap:28px;align-items:center;padding:26px 4px;color:var(--ink);text-decoration:none;position:relative}
+.nl__d{font-size:14px;color:var(--soft);display:flex;flex-direction:column;gap:4px;font-variant-numeric:tabular-nums}
+.nl__d em{font-style:normal;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.nl__d em::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--pri)}
+.nl__b{display:grid;gap:6px;min-width:0}
+.nl__t{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:600;font-size:clamp(20px,2vw,28px);line-height:1.15;letter-spacing:-.02em;transition:transform .4s var(--ee)}
+.nl__x{color:var(--mute);font-size:15px;line-height:1.5;max-width:68ch;overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+.nl__tag{font-size:13px;color:var(--mute);white-space:nowrap}
+.nl__go{font-size:20px;color:var(--soft);transition:transform .35s var(--ee),color .2s;justify-self:end}
+.nl:hover .nl__t{transform:translateX(6px)}.nl:hover .nl__go{transform:translate(3px,-3px);color:var(--pri)}
+:root[data-ij=light] .nl:hover .nl__go{color:#4f7a00}
+.nl:hover .nl__x{-webkit-line-clamp:3}
+.nl:focus-visible{outline:2px solid var(--pri);outline-offset:4px;border-radius:8px}
+@media(max-width:820px){.nl{grid-template-columns:minmax(0,1fr) 24px;gap:8px 16px;padding:22px 0}
+ .nl__d{grid-column:1;grid-row:1;flex-direction:row;align-items:center;gap:10px;font-size:13px}.nl__tag{display:none}
+ .nl__b{grid-column:1/-1;grid-row:2}.nl__go{grid-column:2;grid-row:1}.nl__x{-webkit-line-clamp:2}.nl__t{font-size:21px}}
 /* ---------- footer email: hover tooltip, click to copy ---------- */
 .mail-cp{position:relative;display:inline-flex;align-items:center;gap:12px;padding:0;margin:0;border:0;background:none;color:var(--ink);cursor:pointer;
  font:inherit;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em;line-height:1.2;text-align:left;--mc:#DDF74F}
@@ -1979,7 +1983,7 @@ article.case .case__act .btn.solid{will-change:transform}
 <section class="sec wrap" id="notes" aria-labelledby="notes-h">
  <div class="sec-h"><div><h2 id="notes-h">Notes on product design</h2><p>Short posts I write on LinkedIn about how I think and work.</p></div>
   <a class="notes__follow" href="https://www.linkedin.com/in/imranjamshed/recent-activity/all/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor"/><path d="M7 10v7M7 7v.01M11 17v-4.2c0-1.6 1-2.6 2.4-2.6S16 11.2 16 12.8V17M11 10v7" stroke="var(--bg)" stroke-width="2" stroke-linecap="round"/></svg><span>All posts · 3.6K followers ↗</span></a></div>
- <div class="notes"><a class="note" href="https://www.linkedin.com/feed/update/urn:li:activity:7518733120271970306/" target="_blank" rel="noopener"><span class="note__m"><span class="note__tag">Design systems</span><span>Pinned · Oct 2026</span></span><h3 class="note__t">A design system isn’t a collection of pretty components.</h3><p class="note__x">It’s a way for a team to make decisions consistently, from tokens to real product experiences, and all the way from design to development. The goal isn’t more components; it’s making the next product decision easier.</p><span class="note__go">Read on LinkedIn <b>↗</b></span></a><a class="note" href="https://www.linkedin.com/feed/update/urn:li:activity:7515861783518113794/" target="_blank" rel="noopener"><span class="note__m"><span class="note__tag">Product thinking</span><span>Oct 2026</span></span><h3 class="note__t">Not every problem needs a new screen.</h3><p class="note__x">Sometimes the flow is the problem, or the requirement isn’t clear. Before adding another screen, I ask if we can solve it within the existing flow.</p><span class="note__go">Read on LinkedIn <b>↗</b></span></a><a class="note" href="https://www.linkedin.com/feed/update/urn:li:activity:7506395736591450113/" target="_blank" rel="noopener"><span class="note__m"><span class="note__tag">Career</span><span>Sep 2026</span></span><h3 class="note__t">Less “How should this look?” More “Why are we building this?”</h3><p class="note__x">The UI is still the output, but the thinking happens much earlier: what problem, who has it, and how we’ll know it worked.</p><span class="note__go">Read on LinkedIn <b>↗</b></span></a><a class="note" href="https://www.linkedin.com/feed/update/urn:li:activity:7505282375782772736/" target="_blank" rel="noopener"><span class="note__m"><span class="note__tag">UX</span><span>Sep 2026</span></span><h3 class="note__t">A polished UI can still be a bad product experience.</h3><p class="note__x">Teams can perfect colours and spacing and still miss the problem. Design the experience first, then design the screen.</p><span class="note__go">Read on LinkedIn <b>↗</b></span></a></div>
+ <ol class="notes" role="list"><li><a class="nl" href="https://www.linkedin.com/feed/update/urn:li:activity:7518733120271970306/" target="_blank" rel="noopener"><span class="nl__d">Oct 2026<em>Pinned</em></span><span class="nl__b"><span class="nl__t">A design system isn’t a collection of pretty components.</span><span class="nl__x">It’s a way for a team to make decisions consistently, from tokens to real product experiences, and all the way from design to development. The goal isn’t more components; it’s making the next product decision easier.</span></span><span class="nl__tag">Design systems</span><span class="nl__go" aria-hidden="true">↗</span></a></li><li><a class="nl" href="https://www.linkedin.com/feed/update/urn:li:activity:7515861783518113794/" target="_blank" rel="noopener"><span class="nl__d">Oct 2026</span><span class="nl__b"><span class="nl__t">Not every problem needs a new screen.</span><span class="nl__x">Sometimes the flow is the problem, or the requirement isn’t clear. Before adding another screen, I ask if we can solve it within the existing flow.</span></span><span class="nl__tag">Product thinking</span><span class="nl__go" aria-hidden="true">↗</span></a></li><li><a class="nl" href="https://www.linkedin.com/feed/update/urn:li:activity:7506395736591450113/" target="_blank" rel="noopener"><span class="nl__d">Sep 2026</span><span class="nl__b"><span class="nl__t">Less “How should this look?” More “Why are we building this?”</span><span class="nl__x">The UI is still the output, but the thinking happens much earlier: what problem, who has it, and how we’ll know it worked.</span></span><span class="nl__tag">Career</span><span class="nl__go" aria-hidden="true">↗</span></a></li><li><a class="nl" href="https://www.linkedin.com/feed/update/urn:li:activity:7505282375782772736/" target="_blank" rel="noopener"><span class="nl__d">Sep 2026</span><span class="nl__b"><span class="nl__t">A polished UI can still be a bad product experience.</span><span class="nl__x">Teams can perfect colours and spacing and still miss the problem. Design the experience first, then design the screen.</span></span><span class="nl__tag">UX</span><span class="nl__go" aria-hidden="true">↗</span></a></li></ol>
 </section>
 <section class="sec wrap" id="work-with-me">
  <div class="sec-h"><div><h2>Ways to work with me</h2><p>Open to a full-time role first. I also take on freelance projects, consult, and mentor new designers.</p></div></div>
