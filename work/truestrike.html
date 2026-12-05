@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){var d=document.documentElement,t=null;d.classList.add('js');window.__ijErr=[];addEventListener('error',function(e){window.__ijErr.push((e.message||'error')+' @'+(e.lineno||'?')+':'+(e.colno||'?'))});window.__ijT=setTimeout(function(){d.classList.remove('js');d.classList.add('js-failsafe')},2500);try{t=localStorage.getItem('ij-theme-v2')}catch(e){}if(!t){try{t=sessionStorage.getItem('ij-theme-v2')}catch(e){}}if(!t){var m=/(?:^|;)ij-theme-v2=(light|dark)/.exec(window.name||'');if(m)t=m[1]}if(t!=='light')t='dark';d.setAttribute('data-ij',t)})()</script>
+<script>(function(){var d=document.documentElement,t=null;d.classList.add('js');window.__ijErr=[];addEventListener('error',function(e){window.__ijErr.push((e.message||'error')+' @'+(e.lineno||'?')+':'+(e.colno||'?'))});try{if(document.currentScript&&location.pathname.indexOf('/work/')<0&&!sessionStorage.getItem('ij-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro');sessionStorage.setItem('ij-intro','1')}}catch(e){}window.__ijT=setTimeout(function(){d.classList.remove('js');d.classList.add('js-failsafe')},2500);try{t=localStorage.getItem('ij-theme-v2')}catch(e){}if(!t){try{t=sessionStorage.getItem('ij-theme-v2')}catch(e){}}if(!t){var m=/(?:^|;)ij-theme-v2=(light|dark)/.exec(window.name||'');if(m)t=m[1]}if(t!=='light')t='dark';d.setAttribute('data-ij',t)})()</script>
 <title>TrueStrike · M.Imran Jamshed</title>
 <meta name="description" content="Turning a connected padel concept into one product ecosystem. A case study by M.Imran Jamshed, Senior Product Designer.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0e0d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23DDF74F'%3EIJ%3C/text%3E%3C/svg%3E">
@@ -1790,13 +1790,12 @@ article.case .case__act .btn.solid{will-change:transform}
 .nl__d em{font-style:normal;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
 .nl__d em::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--pri)}
 .nl__b{display:grid;gap:6px;min-width:0}
-.nl__t{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:600;font-size:clamp(20px,2vw,28px);line-height:1.15;letter-spacing:-.02em;transition:transform .4s var(--ee)}
+.nl__t{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:600;font-size:clamp(20px,2vw,28px);line-height:1.15;letter-spacing:-.02em}
 .nl__x{color:var(--mute);font-size:15px;line-height:1.5;max-width:68ch;overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
 .nl__tag{font-size:13px;color:var(--mute);white-space:nowrap}
-.nl__go{font-size:20px;color:var(--soft);transition:transform .35s var(--ee),color .2s;justify-self:end}
-.nl:hover .nl__t{transform:translateX(6px)}.nl:hover .nl__go{transform:translate(3px,-3px);color:var(--pri)}
+.nl__go{font-size:20px;color:var(--soft);transition:color .2s;justify-self:end}
+.nl:hover .nl__go{color:var(--pri)}
 :root[data-ij=light] .nl:hover .nl__go{color:#4f7a00}
-.nl:hover .nl__x{-webkit-line-clamp:3}
 .nl:focus-visible{outline:2px solid var(--pri);outline-offset:4px;border-radius:8px}
 @media(max-width:820px){.nl{grid-template-columns:minmax(0,1fr) 24px;gap:8px 16px;padding:22px 0}
  .nl__d{grid-column:1;grid-row:1;flex-direction:row;align-items:center;gap:10px;font-size:13px}.nl__tag{display:none}
@@ -1828,6 +1827,38 @@ article.case .case__act .btn.solid{will-change:transform}
 .ways__ps{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--silver) border-box}
 .ways__ps::before{background:radial-gradient(520px circle at var(--sx,80%) var(--sy,0%),rgb(255 255 255/.05),transparent 60%)}
 :root[data-ij=light] .ways__ps::before{background:radial-gradient(520px circle at var(--sx,80%) var(--sy,0%),rgb(0 0 0/.03),transparent 60%)}
+/* ---------- Hero: faded design marks behind the photo ---------- */
+.hero__me .doodles{position:absolute;left:-14%;top:-4%;width:110%;height:auto;z-index:-1;color:var(--ink);opacity:1;pointer-events:none;overflow:visible;
+ animation:fade-in-soft 1.4s ease .5s both}
+:root[data-ij=light] .hero__me .doodles{opacity:1}
+.doodles .d-l1{opacity:.22}.doodles .d-l2{opacity:.3}.doodles .d-pen{opacity:.45}.doodles .d-sw{opacity:.7}.doodles .d-cur{opacity:.95}
+:root[data-ij=light] .doodles .d-l2{opacity:.34}
+.doodles .d-l1,.doodles .d-l2,.doodles .d-l3{transition:transform .9s cubic-bezier(.2,.7,.2,1);transform-box:view-box}
+.doodles .d-l1{transform:translate(calc(var(--dx,0)*-6px),calc(var(--dy,0)*-6px))}
+.doodles .d-l2{transform:translate(calc(var(--dx,0)*-14px),calc(var(--dy,0)*-14px))}
+.doodles .d-l3{transform:translate(calc(var(--dx,0)*-26px),calc(var(--dy,0)*-22px))}
+.doodles .d-l3 g[transform^="translate(410"]{opacity:1}
+
+@media(max-width:860px){.hero__me .doodles{left:-10%;width:108%}}
+@media (prefers-reduced-motion:reduce){.hero__me .doodles{animation:none}.doodles .d-l1,.doodles .d-l2,.doodles .d-l3{transition:none;transform:none}}
+/* ---------- First-visit shutter ---------- */
+.shutter{display:none}
+html.intro .shutter{display:block;position:fixed;inset:0;z-index:300;pointer-events:none;animation:shut-off 0s linear 1.75s forwards}
+.shutter__a,.shutter__b{position:absolute;left:0;right:0;height:50.5%;background:#0e0e0d}
+.shutter__a{top:0;animation:shut-up .85s cubic-bezier(.76,0,.24,1) .78s forwards}
+.shutter__b{bottom:0;animation:shut-down .85s cubic-bezier(.76,0,.24,1) .78s forwards}
+.shutter__m{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:10px;color:#f2f0eb;text-align:center;animation:shut-m .5s ease .62s forwards}
+.shutter__m b{font:600 clamp(22px,3vw,34px)/1 "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.02em;animation:rise-sm .6s cubic-bezier(.2,.7,.2,1) both}
+.shutter__m em{display:block;height:2px;width:0;background:#DDF74F;border-radius:2px;animation:shut-line .6s cubic-bezier(.2,.7,.2,1) .12s forwards}
+.shutter__m small{font:500 13px Inter,sans-serif;color:#9c998f;letter-spacing:.04em;animation:rise-sm .6s cubic-bezier(.2,.7,.2,1) .18s both}
+@keyframes shut-up{to{transform:translateY(-101%)}}
+@keyframes shut-down{to{transform:translateY(101%)}}
+@keyframes shut-m{to{opacity:0;transform:translate(-50%,-50%) scale(.98)}}
+@keyframes shut-line{to{width:120px}}
+@keyframes shut-off{to{visibility:hidden}}
+
+.hero--pic{overflow-x:clip}
+.nl__t{transition:color .2s}.nl:hover .nl__t{color:var(--ink)}
 
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400..800&display=swap" rel="stylesheet">
@@ -2126,7 +2157,7 @@ else{const rio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting
   /* safety: anything still hidden after 2.5s (e.g. inside a hidden pane) becomes visible */
   setTimeout(()=>rvEls.forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('is-visible')}),2500);}
 /* staggered children */
-const STG='.notes,.certs,.recs,.steps,.ind,.stats,.ops,.refs,.impl,.flow,.gal,.web-2,.czdet,.meta4,.fis,.dec,.hmw,.val,.bgrid,.apps,.princ,.kv3,.skills,.ba,.quotes,.vs,.usrs,.fnd,.aip,.rsm';
+const STG='.certs,.recs,.steps,.ind,.stats,.ops,.refs,.impl,.flow,.gal,.web-2,.czdet,.meta4,.fis,.dec,.hmw,.val,.bgrid,.apps,.princ,.kv3,.skills,.ba,.quotes,.vs,.usrs,.fnd,.aip,.rsm';
 if(hasIO&&!RM){const sio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('is-inview');sio.unobserve(en.target)}}),{threshold:.15});
   $$(STG).forEach(c=>{if(c.closest('.cs-hero,.case__img'))return;[...c.children].forEach((k,i)=>k.style.setProperty('--i',Math.min(i,8)));c.classList.add('stg');sio.observe(c)})}
 /* highlight sweep */
@@ -2307,6 +2338,15 @@ $$('[data-proto]').forEach(pr=>{
     if((e.key==='q'||e.key==='Q')&&!p.classList.contains('on')){e.preventDefault();open()}
   });
   document.querySelectorAll('[data-ask]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open()})});
+})();
+
+/* hero: design marks drift with the pointer; first-visit shutter clean-up */
+(function(){var h=document.querySelector('.hero--pic'),me=document.getElementById('heroMe');
+  if(h&&me&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var raf=0;h.addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){raf=0;var r=h.getBoundingClientRect();
+      me.style.setProperty('--dx',((e.clientX-r.left)/r.width-.5).toFixed(3));me.style.setProperty('--dy',((e.clientY-r.top)/r.height-.5).toFixed(3))})});
+    h.addEventListener('pointerleave',function(){me.style.setProperty('--dx',0);me.style.setProperty('--dy',0)})}
+  var s=document.getElementById('shutter');if(s){if(!document.documentElement.classList.contains('intro'))s.remove();else setTimeout(function(){s.remove();document.documentElement.classList.remove('intro')},1900)}
 })();
 
 /* failsafe: main script finished, keep the reveal animations */
