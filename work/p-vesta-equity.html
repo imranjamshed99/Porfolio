@@ -1812,6 +1812,18 @@ article.case .case__act .btn.solid{will-change:transform}
 .mail-cp:hover .mail-cp__tip,.mail-cp:focus-visible .mail-cp__tip,.mail-cp.is-copied .mail-cp__tip{opacity:1;transform:none}
 @media(hover:none){.mail-cp:not(.is-copied) .mail-cp__tip{opacity:0}}
 .cg>div{min-width:0}.cg .els{min-height:clamp(24px,2.64vw,34px);align-items:center}
+/* ---------- Ways to work: equal columns, quiet states (icon green, silver border) ---------- */
+.ways{--silver:linear-gradient(135deg,rgb(255 255 255/.5),rgb(255 255 255/.08) 42%,rgb(255 255 255/.06) 60%,rgb(255 255 255/.32))}
+:root[data-ij=light] .ways{--silver:linear-gradient(135deg,rgb(0 0 0/.32),rgb(0 0 0/.07) 42%,rgb(0 0 0/.06) 60%,rgb(0 0 0/.22))}
+@media(min-width:901px){.ways__tabs{height:100%}.ways__t{flex:1 1 0;min-height:0}}
+.ways__t:hover{border-color:color-mix(in srgb,var(--ink) 18%,var(--line))}
+.ways__t:hover .ways__ic{color:var(--pri);border-color:color-mix(in srgb,var(--pri) 45%,var(--line))}
+:root[data-ij=light] .ways__t:hover .ways__ic{color:#4f7a00}
+.ways__t.on,:root[data-ij=light] .ways__t.on{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--silver) border-box}
+.ways__t.on .ways__ic{background:var(--pri);border-color:var(--pri);color:#141413}
+.ways__ps{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--silver) border-box}
+.ways__ps::before{background:radial-gradient(520px circle at var(--sx,80%) var(--sy,0%),rgb(255 255 255/.05),transparent 60%)}
+:root[data-ij=light] .ways__ps::before{background:radial-gradient(520px circle at var(--sx,80%) var(--sy,0%),rgb(0 0 0/.03),transparent 60%)}
 
 </style>
 </head><body data-page="project"><header class="nav">
