@@ -62,6 +62,14 @@ document.addEventListener('click',e=>{if(pop&&!pop.contains(e.target)&&e.target!
 $$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const s=b.querySelector('span')||b,old=s.textContent;
   try{await navigator.clipboard.writeText(EMAIL);s.textContent='Copied!'}catch(e){s.textContent=EMAIL}setTimeout(()=>s.textContent=old,2200)}));
 
+/* footer email: hover shows a tooltip, click copies */
+$$('[data-copy-mail]').forEach(b=>{const tip=b.querySelector('.mail-cp__tip');let tm;
+  b.addEventListener('click',async()=>{clearTimeout(tm);
+    try{await navigator.clipboard.writeText(EMAIL);tip.textContent='Copied!';b.classList.add('is-copied')}
+    catch(e){location.href='mailto:'+EMAIL;return}
+    tm=setTimeout(()=>{tip.textContent='Click to copy';b.classList.remove('is-copied')},1800)});
+  b.addEventListener('mouseleave',()=>{if(!b.classList.contains('is-copied'))tip.textContent='Click to copy'})});
+
 /* clock */
 const ck=$('#clock');
 if(ck){const tick=()=>{try{ck.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Karachi'}).format(new Date())}catch(e){}};tick();setInterval(tick,20000)}
