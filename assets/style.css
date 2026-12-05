@@ -1766,29 +1766,20 @@ article.case .case__act .btn.solid{will-change:transform}
 /* ---------- Notes on product design ---------- */
 .notes__follow{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px 8px 10px;transition:color .2s,border-color .2s}
 .notes__follow svg{width:18px;height:18px;color:#0a66c2}.notes__follow:hover{color:var(--ink);border-color:var(--ink)}
-.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto;gap:14px}
-.note{position:relative;display:flex;flex-direction:column;gap:12px;min-height:220px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);text-decoration:none;
+.notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.note{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;
  transition:transform .35s var(--ee),border-color .25s,box-shadow .35s}
 .note:hover{transform:translateY(-3px);border-color:var(--soft);box-shadow:0 24px 50px -30px rgb(0 0 0/.5)}
 .note:focus-visible{outline:2px solid var(--pri);outline-offset:3px}
-.note--f{grid-row:span 2;padding:30px;justify-content:flex-start;background:radial-gradient(120% 70% at 100% 0%,color-mix(in srgb,var(--pri) 13%,transparent),transparent 60%),var(--card)}
 .note__m{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--soft)}
-.note__tag{font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:999px;padding:4px 10px}
-.note--f .note__tag{background:var(--pri);color:var(--on-pri)}
-.note__t{margin:0;font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:600;font-size:clamp(19px,1.5vw,22px);line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
-.note--f .note__t{font-size:clamp(28px,2.6vw,40px);line-height:1.05;letter-spacing:-.025em}
-.note__x{margin:0;color:var(--mute);font-size:15px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.note--f .note__x{-webkit-line-clamp:7;font-size:16px}
-.note__chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 4px}
-.note__chain span{font-size:13px;font-weight:500;padding:7px 11px;border-radius:10px;border:1px solid var(--line);background:var(--bg)}
-.note__chain span:last-child{background:var(--pri);color:var(--on-pri);border-color:transparent}
-.note__chain i{font-style:normal;color:var(--soft);font-size:13px}
-.note__go{margin-top:auto;font-size:13px;font-weight:500;color:var(--mute);display:inline-flex;gap:6px;align-items:center}
+.note__tag{font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.note__t{margin:0;font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:600;font-size:clamp(18px,1.35vw,20px);line-height:1.22;letter-spacing:-.01em;text-wrap:balance}
+.note__x{margin:0;color:var(--mute);font-size:14px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.note__go{margin-top:auto;padding-top:4px;font-size:13px;font-weight:500;color:var(--mute);display:inline-flex;gap:6px;align-items:center}
 .note__go b{display:inline-block;transition:transform .3s var(--ee)}.note:hover .note__go{color:var(--ink)}.note:hover .note__go b{transform:translate(2px,-2px)}
-@media(max-width:1000px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}.note--f{grid-column:1/-1;grid-row:auto}.note--f .note__x{-webkit-line-clamp:4}}
+@media(max-width:1100px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.notes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(clamp(18px,3.4vw,48px)*-1);padding:2px clamp(18px,3.4vw,48px) 8px;scroll-padding-inline:clamp(18px,3.4vw,48px);scrollbar-width:none}
- .notes::-webkit-scrollbar{display:none}.note{flex:0 0 84%;scroll-snap-align:start;min-height:0;padding:20px}.note--f{flex-basis:88%;padding:22px}
- .note--f .note__t{font-size:26px}.notes__follow span{font-size:13px}}
+ .notes::-webkit-scrollbar{display:none}.note{flex:0 0 82%;scroll-snap-align:start;padding:20px}}
 /* ---------- footer email: hover tooltip, click to copy ---------- */
 .mail-cp{position:relative;display:inline-flex;align-items:center;gap:12px;padding:0;margin:0;border:0;background:none;color:var(--ink);cursor:pointer;
  font:inherit;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em;line-height:1.2;text-align:left;--mc:#DDF74F}
