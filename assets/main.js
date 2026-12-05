@@ -296,3 +296,63 @@ $$('[data-proto]').forEach(pr=>{
   if(RM)stop();raf=requestAnimationFrame(loop);
 });
 }
+
+/* ---------- Ask me: answers written in advance ---------- */
+(function(){
+  var p=document.getElementById('ask'),btn=document.getElementById('askBtn'),log=document.getElementById('askLog'),src=document.getElementById('askData');
+  if(!p||!btn||!log||!src)return;
+  var data;try{data=JSON.parse(src.textContent)}catch(e){return}
+  var all=[];data.forEach(function(g){g.q.forEach(function(q){all.push(q)})});
+  var asked={},busy=false,started=false;
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+  function down(){log.scrollTo({top:log.scrollHeight,behavior:rm?'auto':'smooth'})}
+  function chip(q){var b=el('button','ask__chip');b.type='button';b.textContent=q.q;b.addEventListener('click',function(){ask(q)});return b}
+  function menu(full){
+    var w=el('div','ask__menu');
+    if(full){data.forEach(function(g){w.appendChild(el('small','ask__g',g.g));var r=el('div','ask__chips');g.q.forEach(function(q){r.appendChild(chip(q))});w.appendChild(r)})}
+    else{
+      w.appendChild(el('small','ask__g','Ask me something else'));var r=el('div','ask__chips');
+      var next=all.filter(function(q){return!asked[q.id]}).slice(0,3);
+      next.forEach(function(q){r.appendChild(chip(q))});
+      var s=el('button','ask__all','See all questions');s.type='button';s.addEventListener('click',function(){w.remove();log.appendChild(menu(true));down()});
+      r.appendChild(s);w.appendChild(r);
+      if(!next.length)w.querySelector('.ask__g').textContent='That’s everything I answered in advance';
+    }
+    return w;
+  }
+  function intro(){
+    log.innerHTML='';asked={};
+    log.appendChild(el('div','ask__msg me','<p>Hi, I’m Imran. I’m not at my desk right now, but I’ve answered the questions recruiters and hiring managers usually ask me. Pick one below.</p>'));
+    log.appendChild(menu(true));started=true;
+  }
+  function ask(q){
+    if(busy)return;busy=true;asked[q.id]=1;
+    var m=log.querySelector('.ask__menu');if(m)m.remove();
+    log.appendChild(el('div','ask__msg you',null)).textContent=q.q;
+    var t=el('div','ask__msg me ask__typing','<i></i><i></i><i></i>');t.setAttribute('aria-label','Typing');log.appendChild(t);down();
+    setTimeout(function(){
+      t.classList.remove('ask__typing');t.removeAttribute('aria-label');t.innerHTML=q.a.map(function(x){return'<p>'+x+'</p>'}).join('');
+      log.appendChild(menu(false));busy=false;down();
+      var f=log.querySelector('.ask__menu .ask__chip');if(f&&p.contains(document.activeElement))f.focus({preventScroll:true});
+    },rm?0:Math.min(1100,450+q.a.join(' ').length*1.2));
+  }
+  var last=null;
+  function open(){if(!started)intro();last=document.activeElement;p.hidden=false;requestAnimationFrame(function(){p.classList.add('on')});btn.setAttribute('aria-expanded','true');document.documentElement.classList.add('ask-open');setTimeout(function(){var f=p.querySelector('.ask__chip')||document.getElementById('askClose');f&&f.focus({preventScroll:true})},rm?0:220)}
+  function close(){p.classList.remove('on');btn.setAttribute('aria-expanded','false');document.documentElement.classList.remove('ask-open');setTimeout(function(){p.hidden=true},rm?0:260);if(last&&last.focus)last.focus({preventScroll:true})}
+  btn.addEventListener('click',function(){p.classList.contains('on')?close():open()});
+  document.getElementById('askClose').addEventListener('click',close);
+  document.getElementById('askReset').addEventListener('click',function(){busy=false;intro()});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&p.classList.contains('on')){close();return}
+    var tg=e.target;if(e.metaKey||e.ctrlKey||e.altKey||(tg&&(tg.isContentEditable||/INPUT|TEXTAREA|SELECT/.test(tg.tagName))))return;
+    if((e.key==='q'||e.key==='Q')&&!p.classList.contains('on')){e.preventDefault();open()}
+  });
+  document.querySelectorAll('[data-ask]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open()})});
+})();
+
+/* failsafe: main script finished, keep the reveal animations */
+try{if(window.__ijT)clearTimeout(window.__ijT)}catch(e){}
+/* debug readout: add ?debug=1 to the URL */
+if(/[?&]debug=1/.test(location.search)){var dbg=document.createElement('pre');dbg.style.cssText='position:fixed;left:8px;bottom:8px;z-index:9999;max-width:90vw;white-space:pre-wrap;font:12px/1.4 ui-monospace,Menlo,monospace;background:#111;color:#DDF74F;padding:10px 12px;border-radius:8px;border:1px solid #333';
+ dbg.textContent='UA: '+navigator.userAgent+'\nErrors: '+((window.__ijErr&&window.__ijErr.length)?window.__ijErr.join('\n'):'none')+'\njs class: '+document.documentElement.classList.contains('js');document.body.appendChild(dbg)}
