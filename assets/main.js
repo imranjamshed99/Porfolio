@@ -176,7 +176,7 @@ else{const rio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting
   /* safety: anything still hidden after 2.5s (e.g. inside a hidden pane) becomes visible */
   setTimeout(()=>rvEls.forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('is-visible')}),2500);}
 /* staggered children */
-const STG='.notes,.certs,.recs,.steps,.ind,.stats,.ops,.refs,.impl,.flow,.gal,.web-2,.czdet,.meta4,.fis,.dec,.hmw,.val,.bgrid,.apps,.princ,.kv3,.skills,.ba,.quotes,.vs,.usrs,.fnd,.aip,.rsm';
+const STG='.certs,.recs,.steps,.ind,.stats,.ops,.refs,.impl,.flow,.gal,.web-2,.czdet,.meta4,.fis,.dec,.hmw,.val,.bgrid,.apps,.princ,.kv3,.skills,.ba,.quotes,.vs,.usrs,.fnd,.aip,.rsm';
 if(hasIO&&!RM){const sio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('is-inview');sio.unobserve(en.target)}}),{threshold:.15});
   $$(STG).forEach(c=>{if(c.closest('.cs-hero,.case__img'))return;[...c.children].forEach((k,i)=>k.style.setProperty('--i',Math.min(i,8)));c.classList.add('stg');sio.observe(c)})}
 /* highlight sweep */
@@ -357,6 +357,15 @@ $$('[data-proto]').forEach(pr=>{
     if((e.key==='q'||e.key==='Q')&&!p.classList.contains('on')){e.preventDefault();open()}
   });
   document.querySelectorAll('[data-ask]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open()})});
+})();
+
+/* hero: design marks drift with the pointer; first-visit shutter clean-up */
+(function(){var h=document.querySelector('.hero--pic'),me=document.getElementById('heroMe');
+  if(h&&me&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var raf=0;h.addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){raf=0;var r=h.getBoundingClientRect();
+      me.style.setProperty('--dx',((e.clientX-r.left)/r.width-.5).toFixed(3));me.style.setProperty('--dy',((e.clientY-r.top)/r.height-.5).toFixed(3))})});
+    h.addEventListener('pointerleave',function(){me.style.setProperty('--dx',0);me.style.setProperty('--dy',0)})}
+  var s=document.getElementById('shutter');if(s){if(!document.documentElement.classList.contains('intro'))s.remove();else setTimeout(function(){s.remove();document.documentElement.classList.remove('intro')},1900)}
 })();
 
 /* failsafe: main script finished, keep the reveal animations */
