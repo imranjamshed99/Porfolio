@@ -168,7 +168,7 @@ else{const rio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting
   /* safety: anything still hidden after 2.5s (e.g. inside a hidden pane) becomes visible */
   setTimeout(()=>rvEls.forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('is-visible')}),2500);}
 /* staggered children */
-const STG='.certs,.recs,.steps,.ind,.stats,.ops,.refs,.impl,.flow,.gal,.web-2,.czdet,.meta4,.fis,.dec,.hmw,.val,.bgrid,.apps,.princ,.kv3,.skills,.ba,.quotes,.vs,.usrs,.fnd,.aip,.rsm';
+const STG='.notes,.certs,.recs,.steps,.ind,.stats,.ops,.refs,.impl,.flow,.gal,.web-2,.czdet,.meta4,.fis,.dec,.hmw,.val,.bgrid,.apps,.princ,.kv3,.skills,.ba,.quotes,.vs,.usrs,.fnd,.aip,.rsm';
 if(hasIO&&!RM){const sio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('is-inview');sio.unobserve(en.target)}}),{threshold:.15});
   $$(STG).forEach(c=>{if(c.closest('.cs-hero,.case__img'))return;[...c.children].forEach((k,i)=>k.style.setProperty('--i',Math.min(i,8)));c.classList.add('stg');sio.observe(c)})}
 /* highlight sweep */
