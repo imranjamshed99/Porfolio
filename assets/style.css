@@ -1729,7 +1729,7 @@ article.case .case__act .btn.solid{will-change:transform}
 .rxds .thm__app .tchip{color:#0C0E0F;background:#fff}
 /* ---------- Ask me ---------- */
 .ask-btn{display:inline-flex;align-items:center;gap:8px}
-.ask-btn img{width:18px;height:18px;border-radius:50%;object-fit:cover;object-position:50% 20%;background:#2a2a27}
+.ask-btn img{width:20px;height:20px;border-radius:50%;object-fit:cover;object-position:50% 22%;background:#2a2a27}
 .ask{position:fixed;z-index:80;top:10px;right:10px;bottom:10px;width:min(400px,calc(100vw - 20px));display:flex;flex-direction:column;background:var(--card);color:var(--ink);
  border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px rgb(0 0 0/.55);opacity:0;transform:translateX(16px);transition:opacity .25s,transform .3s var(--ee);overflow:hidden}
 .ask.on{opacity:1;transform:none}
