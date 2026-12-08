@@ -1951,3 +1951,4 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .vcalc__bb>div.t{background:#3D405B;border-color:#3D405B;color:#fff}.vcalc__bb>div.t small{color:#EEBC6D}
 .vcalc__n{grid-column:1/-1;margin:0;font-size:13px;color:#5E6075;line-height:1.5}
 @media(max-width:760px){.vcalc{grid-template-columns:1fr;padding:14px}.vcalc__bb{grid-template-columns:1fr 1fr}.vcalc__bb>div.t{grid-column:1/-1}.ve-ds .mp{grid-template-columns:auto auto auto;}.ve-ds .mp small{grid-column:1/-1;justify-self:start}}
+@media(max-width:760px){.nav__cv{display:none}}
