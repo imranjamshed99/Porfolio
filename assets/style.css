@@ -173,7 +173,7 @@ footer h2{font-size:clamp(46px,8vw,120px);letter-spacing:-.045em;line-height:.98
 /* ---------- case study page ---------- */
 .cs{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,4vw,64px);padding-top:36px}
 .toc{position:sticky;top:84px;align-self:start;font-size:13px}
-.toc .back{display:flex;width:max-content;gap:8px;color:var(--mute);text-decoration:none;margin-bottom:20px}
+.toc .back{display:flex;align-items:center;width:max-content;gap:6px;color:var(--mute);text-decoration:none;margin-bottom:20px}
 .toc .back:hover{color:var(--ink)}
 .mode{display:inline-flex;border:1px solid var(--line);border-radius:30px;padding:3px;margin-bottom:22px}
 .mode button{border:0;background:transparent;color:var(--mute);font:500 13px Inter,sans-serif;padding:6px 12px;border-radius:30px;cursor:pointer;display:flex;gap:6px;align-items:center}
