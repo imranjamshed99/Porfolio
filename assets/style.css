@@ -2235,14 +2235,17 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .mrv{margin:18px 0 30px}
 .mrv__win{box-shadow:0 0 0 1px var(--line),0 40px 80px -40px rgb(0 0 0/.6)}
 .mrv__st{position:relative;aspect-ratio:1366/768;overflow:hidden;background:#fff}
-.mrv__img{position:absolute;left:0;top:0;width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:fill!important;opacity:0;transition:opacity .35s}
+.mrv__img{position:absolute;left:0;top:0;width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:fill!important;opacity:0;transition:opacity .12s}
 .mrv__img.on{opacity:1}
 .mrv__cur{position:absolute;left:0;top:0;width:22px;height:22px;margin:-2px 0 0 -3px;z-index:3;pointer-events:none;filter:drop-shadow(0 2px 3px rgb(0 0 0/.35))}
-.mrv__cur svg{display:block;width:100%;height:100%;transition:transform .15s}.mrv__cur.dn svg{transform:scale(.82)}
-.mrv__rp{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:3px solid #B2AB37;opacity:0;z-index:2;pointer-events:none}
-.mrv__rp.go{animation:mrRp .55s ease-out}
-.mrv__rp.go{transition:none}
-@keyframes mrRp{0%{opacity:.95;scale:.3}100%{opacity:0;scale:1.4}}
+.mrv__cur svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .1s}
+.mrv__cur .hd{display:none;margin:-1px 0 0 -6px;width:24px;height:24px}
+.mrv__cur.hand .ar{display:none}.mrv__cur.hand .hd{display:block}
+.mrv__cur.dn svg{transform:scale(.86)}
+.mrv__hv{position:absolute;z-index:2;pointer-events:none;opacity:0;background:rgb(31 42 29/.07);box-shadow:0 0 0 2px rgb(178 171 55/.0);transition:opacity .12s}
+.mrv__hv.on{opacity:1;box-shadow:0 2px 10px -2px rgb(31 42 29/.25)}
+.mrv__hv.dk{background:rgb(255 255 255/.12)}
+.mrv__hv.dn{background:rgb(31 42 29/.16)}.mrv__hv.dk.dn{background:rgb(255 255 255/.22)}
 .mrv__bar{display:flex;align-items:center;gap:14px;margin-top:14px}
 .mrv__pp{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--panel);cursor:pointer;position:relative}
 .mrv__pp::before,.mrv__pp::after{content:"";position:absolute;top:12px;width:4px;height:14px;border-radius:2px;background:var(--ink)}
