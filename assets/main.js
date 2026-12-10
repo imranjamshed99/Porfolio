@@ -252,7 +252,7 @@ if(rail){let down=false,sx=0,sl=0,moved=0;
   rail.addEventListener('dragstart',e=>e.preventDefault())}
 /* image zoom for case-study screens */
 if(page==='case'){
-  const imgs=$$('.cs article img').filter(i=>!i.closest('.cs-hero,.cs-h,.lock,.apps,.spl,.wm,.czsys__mk,.proto,.wt')&&!/logo|mark|word/i.test(i.getAttribute('src')||''));
+  const imgs=$$('.cs article img').filter(i=>!i.closest('.cs-hero,.cs-h,.lock,.apps,.spl,.wm,.czsys__mk,.proto,.wt,.mrt__ths,.mrlogo,.mrlock')&&!/logo|mark|word/i.test(i.getAttribute('src')||''));
   let z=null;
   const close=()=>{if(!z)return;const el=z;z=null;el.classList.add('is-closing');document.body.style.overflow='';setTimeout(()=>el.remove(),180)};
   const open=img=>{z=document.createElement('div');z.className='zoom';z.setAttribute('role','dialog');z.setAttribute('aria-label','Image preview');
