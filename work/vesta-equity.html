@@ -2073,17 +2073,18 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .mrw__svg text{text-anchor:middle;font:600 15px var(--brand-font,Monda),sans-serif;fill:#F7F6EA}
 .mrw__svg text.s{font:700 10px Poppins,sans-serif;letter-spacing:.2em;fill:#B9BFA9}
 .mrw__svg text.c{font:700 21px var(--brand-font,Monda),sans-serif;fill:var(--ink)}
-.mrw__n circle{fill:#3E4D3A;stroke:var(--bg);stroke-width:6;animation:mrwOn 10s infinite;animation-delay:calc(var(--i)*2s - .4s)}
-@keyframes mrwOn{0%,20%{fill:#B2AB37}24%,100%{fill:#3E4D3A}}
-.mrw__n text{animation:mrwT 10s infinite;animation-delay:calc(var(--i)*2s - .4s)}
+.mrw__n circle{fill:#3E4D3A;stroke:var(--bg);stroke-width:6;animation:mrwOn 12.5s linear infinite;animation-delay:var(--d)}
+@keyframes mrwOn{0%{fill:#3E4D3A}1.5%,11%{fill:#B2AB37}12.5%,100%{fill:#3E4D3A}}
+.mrw__n text{animation:mrwT 12.5s linear infinite;animation-delay:var(--d)}
 .mrw__n text.s{animation-name:mrwTs}
-@keyframes mrwT{0%,20%{fill:#1F2A1D}24%,100%{fill:#F7F6EA}}
-@keyframes mrwTs{0%,20%{fill:#3E4D3A}24%,100%{fill:#B9BFA9}}
+@keyframes mrwT{0%{fill:#F7F6EA}1.5%,11%{fill:#1F2A1D}12.5%,100%{fill:#F7F6EA}}
+@keyframes mrwTs{0%{fill:#B9BFA9}1.5%,11%{fill:#3E4D3A}12.5%,100%{fill:#B9BFA9}}
 .mrw__l{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:w}
-.mrw__l li{counter-increment:w;display:grid;grid-template-columns:34px 1fr;gap:2px 12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);animation:mrwL 10s infinite;animation-delay:calc(var(--i)*2s - .4s)}
-.mrw__l li::before{content:counter(w);grid-row:span 2;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 13px Poppins,sans-serif;background:#3E4D3A;color:#F7F6EA}
+.mrw__l li{counter-increment:w;display:grid;grid-template-columns:34px 1fr;gap:2px 12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:transparent;animation:mrwL 12.5s linear infinite;animation-delay:var(--d)}
+.mrw__l li::before{content:counter(w);grid-row:span 2;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 13px Poppins,sans-serif;background:var(--panel);color:var(--mute);animation:mrwN 12.5s linear infinite;animation-delay:var(--d)}
 .mrw__l b{font-size:15px}.mrw__l span{font-size:13.5px;color:var(--mute);line-height:1.5}
-@keyframes mrwL{0%,20%{border-color:#B2AB37;box-shadow:0 0 0 1px #B2AB37}24%,100%{border-color:var(--line);box-shadow:none}}
+@keyframes mrwL{0%{background:transparent}1.5%,11%{background:var(--panel)}12.5%,100%{background:transparent}}
+@keyframes mrwN{0%{background:var(--panel);color:var(--mute)}1.5%,11%{background:var(--ink);color:var(--bg)}12.5%,100%{background:var(--panel);color:var(--mute)}}
 @media(max-width:860px){.mrw{grid-template-columns:1fr}.mrw__svg{max-width:420px}}
 /* stakeholder call */
 .mrc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;margin:26px 0 30px}
@@ -2246,7 +2247,7 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .mrfix span{font-size:12px;font-weight:600}.mrfix .no{color:#C2410C}.mrfix .ok{color:#2F6B2A}
 .mrfix .lk{font:500 14px Poppins,sans-serif;color:#B2AB37;text-decoration:underline;text-underline-offset:3px}.mrfix .lk.fx{color:#6F6A22}
 @media(max-width:560px){.mrfix{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.mrcard,.mrw__n circle,.mrw__n text,.mrw__l li,.mrc__t,.mrbars i::after,.toast,.mrci.add,.mrcard .cal span.on,.mrcard .tm i,.mrc__bar i{animation:none!important}.toast{opacity:1}.mrw__svg .dot{display:none}}
+@media (prefers-reduced-motion:reduce){.mrcard,.mrw__n circle,.mrw__n text,.mrw__l li,.mrw__l li::before,.mrc__t,.mrbars i::after,.toast,.mrci.add,.mrcard .cal span.on,.mrcard .tm i,.mrc__bar i{animation:none!important}.toast{opacity:1}.mrw__svg .dot{display:none}}
 .mrt__p[hidden]{display:none!important}
 .sp-card .im img.cv{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:560px){.mrw__svg text{font-size:19px}.mrw__svg text.s{font-size:12px}.mrw__svg text.c{font-size:24px}}
