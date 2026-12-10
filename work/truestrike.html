@@ -2248,6 +2248,33 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .mrt__p[hidden]{display:none!important}
 .sp-card .im img.cv{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:560px){.mrw__svg text{font-size:19px}.mrw__svg text.s{font-size:12px}.mrw__svg text.c{font-size:24px}}
+/* My Remedy: flow walkthrough */
+.mrv{margin:18px 0 30px}
+.mrv__win{box-shadow:0 0 0 1px var(--line),0 40px 80px -40px rgb(0 0 0/.6)}
+.mrv__st{position:relative;aspect-ratio:1366/768;overflow:hidden;background:#fff}
+.mrv__img{position:absolute;left:0;top:0;width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:fill!important;opacity:0;transition:opacity .35s}
+.mrv__img.on{opacity:1}
+.mrv__cur{position:absolute;left:0;top:0;width:22px;height:22px;margin:-2px 0 0 -3px;z-index:3;pointer-events:none;filter:drop-shadow(0 2px 3px rgb(0 0 0/.35))}
+.mrv__cur svg{display:block;width:100%;height:100%;transition:transform .15s}.mrv__cur.dn svg{transform:scale(.82)}
+.mrv__rp{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:3px solid #B2AB37;opacity:0;z-index:2;pointer-events:none}
+.mrv__rp.go{animation:mrRp .55s ease-out}
+.mrv__rp.go{transition:none}
+@keyframes mrRp{0%{opacity:.95;scale:.3}100%{opacity:0;scale:1.4}}
+.mrv__bar{display:flex;align-items:center;gap:14px;margin-top:14px}
+.mrv__pp{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--panel);cursor:pointer;position:relative}
+.mrv__pp::before,.mrv__pp::after{content:"";position:absolute;top:12px;width:4px;height:14px;border-radius:2px;background:var(--ink)}
+.mrv__pp::before{left:13px}.mrv__pp::after{left:20px}
+.mrv__pp.pz::before{left:15px;width:0;height:0;border-radius:0;background:none;border-left:12px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent}.mrv__pp.pz::after{display:none}
+.mrv__cap{flex:1;margin:0;font-size:15px;line-height:1.45;min-height:2.9em;display:flex;align-items:center}
+.mrv__n{flex:none;font:500 12px ui-monospace,Menlo,monospace;color:var(--soft)}
+.mrv__prog{height:3px;border-radius:3px;background:var(--line);margin:12px 0 10px;overflow:hidden}
+.mrv__prog i{display:block;height:100%;width:var(--p,0%);background:#B2AB37;transition:width .4s}
+.mrv__cs{display:flex;flex-wrap:wrap;gap:6px}
+.mrv__c{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);font:500 12.5px inherit;font-family:inherit;cursor:pointer;transition:background .25s,color .25s}
+.mrv__c i{width:6px;height:6px;border-radius:50%;background:var(--line)}
+.mrv__c.done{color:var(--ink)}.mrv__c.done i{background:var(--mute)}
+.mrv__c.on{background:var(--panel);color:var(--ink);border-color:var(--panel)}.mrv__c.on i{background:var(--ink)}
+@media(max-width:560px){.mrv__cur{width:16px;height:16px}.mrv__cap{font-size:14px}.mrv__c{padding:5px 10px;font-size:12px}}
 
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400..800&display=swap" rel="stylesheet">
