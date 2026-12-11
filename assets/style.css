@@ -2356,3 +2356,13 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .rnext li{border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:6px;align-content:start}
 .rnext li b{font-weight:600}
 .rnext li span{color:var(--mute);font-size:15px;line-height:1.5}
+/* Bloomly */
+.blarch{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0 8px}
+.blf{margin:0}.blf img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line,rgba(0,0,0,.08));background:#0a120c}
+.blf figcaption{font-size:13px;color:var(--muted,#666);margin-top:10px;line-height:1.45}
+.blrm{margin:22px 0 0}.blrm__s{overflow-x:auto;border-radius:14px;border:1px solid var(--line,rgba(0,0,0,.08))}
+.blrm__s img{display:block;height:auto;width:100%;min-width:900px}
+.blrm figcaption{font-size:13px;color:var(--muted,#666);margin-top:10px}
+@media(min-width:641px){.blrm figcaption{display:none}}
+@media(max-width:900px){.blarch{grid-template-columns:1fr}}
+@media(min-width:901px){.usrs:has(>.usr:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
