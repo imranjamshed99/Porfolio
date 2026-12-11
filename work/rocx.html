@@ -2342,6 +2342,14 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .glance dt{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ts,var(--soft));margin-bottom:6px}
 .glance dd{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
 @media(max-width:860px){.glance{grid-template-columns:1fr}.glance>div{padding:14px 0 0}.glance>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:14px}}
+/* hover states stay neutral (white/grey) across the site; colour is for content, not hover */
+.cert:hover{border-color:color-mix(in srgb,var(--ink) 28%,var(--line))}
+.nl:hover .nl__go,:root[data-ij=light] .nl:hover .nl__go{color:var(--ink)}
+.ways__t:hover .ways__ic,:root[data-ij=light] .ways__t:hover .ways__ic{color:var(--ink);border-color:color-mix(in srgb,var(--ink) 30%,var(--line))}
+.els a:hover,.more a:hover b{color:var(--ink)}
+.mrlogo__why li:hover{border-color:color-mix(in srgb,var(--ink) 28%,var(--line))}
+.mrlogo__why li:hover::before{background:var(--ink);color:var(--bg)}
+.mrlogo:has(.mrlogo__why li:nth-child(1):hover) .p1,.mrlogo:has(.mrlogo__why li:nth-child(2):hover) .p2,.mrlogo:has(.mrlogo__why li:nth-child(3):hover) .p3,.mrlogo:has(.mrlogo__why li:nth-child(4):hover) .p4{background:#1F2A1D;color:#fff}
 
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
