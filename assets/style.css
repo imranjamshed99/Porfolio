@@ -2294,3 +2294,4 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 @media(max-width:560px){.sdw .sdays img{height:220px}}
 .rail{padding-inline:max(clamp(18px,4vw,72px),calc((100vw - 1600px)/2 + clamp(18px,4vw,72px)));scroll-padding-inline:max(clamp(18px,4vw,72px),calc((100vw - 1600px)/2 + clamp(18px,4vw,72px)))}
 .hero__proof span{white-space:nowrap}
+.hero__proof b{font-weight:600;color:var(--ink)}.hero__proof span{color:var(--ink)}
