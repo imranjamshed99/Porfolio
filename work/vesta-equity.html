@@ -2350,6 +2350,11 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .mrlogo__why li:hover{border-color:color-mix(in srgb,var(--ink) 28%,var(--line))}
 .mrlogo__why li:hover::before{background:var(--ink);color:var(--bg)}
 .mrlogo:has(.mrlogo__why li:nth-child(1):hover) .p1,.mrlogo:has(.mrlogo__why li:nth-child(2):hover) .p2,.mrlogo:has(.mrlogo__why li:nth-child(3):hover) .p3,.mrlogo:has(.mrlogo__why li:nth-child(4):hover) .p4{background:#1F2A1D;color:#fff}
+/* light mode: keep small labels readable (WCAG AA) */
+:root[data-ij=light]{--soft:#706d65}
+:root[data-ij=light] .glance dt,:root[data-ij=light] .mre__c small{color:var(--mute)}
+:root[data-ij=dark]{--soft:#7d7b74}
+.glance dt{color:var(--mute)}
 
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..800&display=swap" rel="stylesheet">
