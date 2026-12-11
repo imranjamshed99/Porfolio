@@ -2313,6 +2313,21 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .hero__proof span{white-space:nowrap}
 .hero__proof b{font-weight:600;color:var(--ink)}.hero__proof span{color:var(--ink)}
 .hero__eye .nw{white-space:nowrap}
+/* hero bottom bar: local time + here now */
+.here{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.here i{font-style:normal;opacity:.6;margin:0 2px}
+.here #clock{font-variant-numeric:tabular-nums}
+.here__sep{width:1px;height:22px;background:var(--line)}
+.here__sep:has(+ .here__now[hidden]){display:none}
+.here__now{display:inline-flex;align-items:center;gap:10px}
+.here__dot{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 rgb(74 222 128/.5);animation:herePulse 2.4s infinite}
+@keyframes herePulse{70%{box-shadow:0 0 0 7px rgb(74 222 128/0)}100%{box-shadow:0 0 0 0 rgb(74 222 128/0)}}
+.here__flag{width:24px;height:24px;border-radius:50%;overflow:hidden;display:grid;place-items:center;box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--line);background:var(--panel)}
+.here__flag img{width:100%;height:100%;object-fit:cover;display:block}
+.here__flag.emo{font-size:16px;line-height:1}
+.hero .meta .jump{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.here__dot{animation:none}}
+@media(max-width:560px){.here{gap:10px}.here__sep{display:none}}
 
 </style>
 </head><body data-page="home"><div class="shutter" id="shutter" aria-hidden="true"><i class="shutter__a"></i><i class="shutter__b"></i><span class="shutter__m"><b>M.Imran Jamshed</b><em></em><small>Senior Product Designer</small></span></div><header class="nav">
@@ -2348,13 +2363,13 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
  <g class="d-l3"><g class="d-pen" transform="translate(150 196) rotate(-18)" stroke="currentColor" stroke-width="1.4"><path d="M0 0 L14 34 L0 46 L-14 34 Z"/><path d="M0 0 V22"/><circle cx="0" cy="25" r="3"/><path d="M-10 52 H10"/></g></g>
 </svg><div class="me__in"><img src="assets/me.webp" alt="" width="1310" height="1332" fetchpriority="high"><img class="me__lt" src="assets/me.webp" alt="" width="1310" height="1332"></div></figure>
  <div class="hero__txt">
-  <p class="hero__eye"><span class="dot"></span><span>Open to work · Remote or hybrid · <span class="nw">Pakistan (UTC+5)</span></span></p>
+  <p class="hero__eye"><span class="dot"></span><span>Open to work · Remote or hybrid</span></p>
   <h1 class="hero__t"><span class="hero__line"><span class="serif">M.Imran Jamshed</span></span>
    <span class="hero__line hero__role"><span class="sr">Senior Product Designer</span><span class="rot" id="rot" aria-hidden="true"><b class="on">Senior Product Designer</b><b>UX / UI Designer</b><b>Design Systems Designer</b><b>AI-first Product Designer</b></span></span></h1>
   <p class="hero__say">I find where people get stuck, and design the way out.</p>
   <p class="hero__proof"><b>10+ years</b> designing for <span>AI</span>, <span>FinTech</span>, <span>HealthTech</span> and <span>B2B SaaS</span> products.</p>
  </div>
- <div class="meta"><span id="clock" hidden>--:--</span><a class="jump" href="#work">Scroll to see the work <span class="nud"><svg class="ar" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5v9M4.5 9 8 12.5 11.5 9"/></svg></span></a></div>
+ <div class="meta"><div class="here"><span>Rawalpindi <i>·</i> <span id="clock">--:--</span> local time</span><span class="here__sep" aria-hidden="true"></span><span class="here__now" id="hereNow" hidden><b class="here__dot" aria-hidden="true"></b><span class="here__flag" id="hereFlag"></span>here now</span></div><a class="jump" href="#work">Selected work <span class="nud"><svg class="ar" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5v9M4.5 9 8 12.5 11.5 9"/></svg></span></a></div>
 </section>
 
 <section class="sec" id="work">
@@ -2515,6 +2530,21 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 <script>
 {
 const root=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* "here now": the visitor's country, guessed from the browser's own time zone or language. Nothing is sent anywhere. */
+(()=>{const el=document.getElementById('hereNow'),fl=document.getElementById('hereFlag');if(!el)return;
+ const TZ={Karachi:'PK',Kolkata:'IN',Calcutta:'IN',Dubai:'AE',Riyadh:'SA',Qatar:'QA',Kuwait:'KW',Bahrain:'BH',Muscat:'OM',Dhaka:'BD',Colombo:'LK',Kathmandu:'NP',Kabul:'AF',Tehran:'IR',Baghdad:'IQ',Amman:'JO',Beirut:'LB',Jerusalem:'IL',Tel_Aviv:'IL',Singapore:'SG',Kuala_Lumpur:'MY',Jakarta:'ID',Manila:'PH',Bangkok:'TH',Ho_Chi_Minh:'VN',Saigon:'VN',Hong_Kong:'HK',Shanghai:'CN',Taipei:'TW',Tokyo:'JP',Seoul:'KR',Tashkent:'UZ',Almaty:'KZ',
+  London:'GB',Dublin:'IE',Lisbon:'PT',Madrid:'ES',Paris:'FR',Brussels:'BE',Amsterdam:'NL',Luxembourg:'LU',Berlin:'DE',Zurich:'CH',Vienna:'AT',Rome:'IT',Prague:'CZ',Warsaw:'PL',Budapest:'HU',Copenhagen:'DK',Stockholm:'SE',Oslo:'NO',Helsinki:'FI',Tallinn:'EE',Riga:'LV',Vilnius:'LT',Athens:'GR',Bucharest:'RO',Sofia:'BG',Belgrade:'RS',Zagreb:'HR',Istanbul:'TR',Kyiv:'UA',Kiev:'UA',Moscow:'RU',
+  Cairo:'EG',Casablanca:'MA',Tunis:'TN',Lagos:'NG',Accra:'GH',Nairobi:'KE',Addis_Ababa:'ET',Johannesburg:'ZA',
+  New_York:'US',Chicago:'US',Denver:'US',Los_Angeles:'US',Phoenix:'US',Anchorage:'US',Honolulu:'US',Detroit:'US',Indianapolis:'US',Boise:'US',Toronto:'CA',Vancouver:'CA',Edmonton:'CA',Winnipeg:'CA',Halifax:'CA',Regina:'CA',St_Johns:'CA',Montreal:'CA',
+  Mexico_City:'MX',Bogota:'CO',Lima:'PE',Santiago:'CL',Buenos_Aires:'AR',Sao_Paulo:'BR',Montevideo:'UY',Caracas:'VE',Panama:'PA',Costa_Rica:'CR',
+  Sydney:'AU',Melbourne:'AU',Brisbane:'AU',Perth:'AU',Adelaide:'AU',Hobart:'AU',Darwin:'AU',Auckland:'NZ'};
+ let cc='';try{const z=Intl.DateTimeFormat().resolvedOptions().timeZone||'';cc=TZ[z.split('/').pop()]||''}catch(e){}
+ if(!cc){const m=(navigator.language||'').match(/-([A-Z]{2})$/i);if(m)cc=m[1].toUpperCase()}
+ if(!cc)return;let name=cc;try{name=new Intl.DisplayNames(['en'],{type:'region'}).of(cc)||cc}catch(e){}
+ const flag=[...cc].map(c=>String.fromCodePoint(127397+c.charCodeAt(0))).join('');
+ const im=new Image();im.alt='';im.width=22;im.height=22;im.src='https://flagcdn.com/w80/'+cc.toLowerCase()+'.png';
+ im.onerror=()=>{fl.textContent=flag;fl.classList.add('emo')};fl.appendChild(im);
+ el.title='You are visiting from '+name;el.setAttribute('aria-label','You are visiting from '+name);el.hidden=false})();
 /* keep the address clean: imranjamshed.com, no index.html and no #section */
 (()=>{const clean=()=>{try{const p=location.pathname.replace(/\/index\.html$/,'/');if(location.hash||p!==location.pathname)history.replaceState(history.state,'',p+location.search)}catch(e){}};
  addEventListener('hashchange',()=>setTimeout(clean,0));

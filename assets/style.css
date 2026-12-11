@@ -2296,3 +2296,18 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .hero__proof span{white-space:nowrap}
 .hero__proof b{font-weight:600;color:var(--ink)}.hero__proof span{color:var(--ink)}
 .hero__eye .nw{white-space:nowrap}
+/* hero bottom bar: local time + here now */
+.here{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.here i{font-style:normal;opacity:.6;margin:0 2px}
+.here #clock{font-variant-numeric:tabular-nums}
+.here__sep{width:1px;height:22px;background:var(--line)}
+.here__sep:has(+ .here__now[hidden]){display:none}
+.here__now{display:inline-flex;align-items:center;gap:10px}
+.here__dot{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 rgb(74 222 128/.5);animation:herePulse 2.4s infinite}
+@keyframes herePulse{70%{box-shadow:0 0 0 7px rgb(74 222 128/0)}100%{box-shadow:0 0 0 0 rgb(74 222 128/0)}}
+.here__flag{width:24px;height:24px;border-radius:50%;overflow:hidden;display:grid;place-items:center;box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--line);background:var(--panel)}
+.here__flag img{width:100%;height:100%;object-fit:cover;display:block}
+.here__flag.emo{font-size:16px;line-height:1}
+.hero .meta .jump{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.here__dot{animation:none}}
+@media(max-width:560px){.here{gap:10px}.here__sep{display:none}}

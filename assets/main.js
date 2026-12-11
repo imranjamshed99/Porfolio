@@ -1,5 +1,20 @@
 {
 const root=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* "here now": the visitor's country, guessed from the browser's own time zone or language. Nothing is sent anywhere. */
+(()=>{const el=document.getElementById('hereNow'),fl=document.getElementById('hereFlag');if(!el)return;
+ const TZ={Karachi:'PK',Kolkata:'IN',Calcutta:'IN',Dubai:'AE',Riyadh:'SA',Qatar:'QA',Kuwait:'KW',Bahrain:'BH',Muscat:'OM',Dhaka:'BD',Colombo:'LK',Kathmandu:'NP',Kabul:'AF',Tehran:'IR',Baghdad:'IQ',Amman:'JO',Beirut:'LB',Jerusalem:'IL',Tel_Aviv:'IL',Singapore:'SG',Kuala_Lumpur:'MY',Jakarta:'ID',Manila:'PH',Bangkok:'TH',Ho_Chi_Minh:'VN',Saigon:'VN',Hong_Kong:'HK',Shanghai:'CN',Taipei:'TW',Tokyo:'JP',Seoul:'KR',Tashkent:'UZ',Almaty:'KZ',
+  London:'GB',Dublin:'IE',Lisbon:'PT',Madrid:'ES',Paris:'FR',Brussels:'BE',Amsterdam:'NL',Luxembourg:'LU',Berlin:'DE',Zurich:'CH',Vienna:'AT',Rome:'IT',Prague:'CZ',Warsaw:'PL',Budapest:'HU',Copenhagen:'DK',Stockholm:'SE',Oslo:'NO',Helsinki:'FI',Tallinn:'EE',Riga:'LV',Vilnius:'LT',Athens:'GR',Bucharest:'RO',Sofia:'BG',Belgrade:'RS',Zagreb:'HR',Istanbul:'TR',Kyiv:'UA',Kiev:'UA',Moscow:'RU',
+  Cairo:'EG',Casablanca:'MA',Tunis:'TN',Lagos:'NG',Accra:'GH',Nairobi:'KE',Addis_Ababa:'ET',Johannesburg:'ZA',
+  New_York:'US',Chicago:'US',Denver:'US',Los_Angeles:'US',Phoenix:'US',Anchorage:'US',Honolulu:'US',Detroit:'US',Indianapolis:'US',Boise:'US',Toronto:'CA',Vancouver:'CA',Edmonton:'CA',Winnipeg:'CA',Halifax:'CA',Regina:'CA',St_Johns:'CA',Montreal:'CA',
+  Mexico_City:'MX',Bogota:'CO',Lima:'PE',Santiago:'CL',Buenos_Aires:'AR',Sao_Paulo:'BR',Montevideo:'UY',Caracas:'VE',Panama:'PA',Costa_Rica:'CR',
+  Sydney:'AU',Melbourne:'AU',Brisbane:'AU',Perth:'AU',Adelaide:'AU',Hobart:'AU',Darwin:'AU',Auckland:'NZ'};
+ let cc='';try{const z=Intl.DateTimeFormat().resolvedOptions().timeZone||'';cc=TZ[z.split('/').pop()]||''}catch(e){}
+ if(!cc){const m=(navigator.language||'').match(/-([A-Z]{2})$/i);if(m)cc=m[1].toUpperCase()}
+ if(!cc)return;let name=cc;try{name=new Intl.DisplayNames(['en'],{type:'region'}).of(cc)||cc}catch(e){}
+ const flag=[...cc].map(c=>String.fromCodePoint(127397+c.charCodeAt(0))).join('');
+ const im=new Image();im.alt='';im.width=22;im.height=22;im.src='https://flagcdn.com/w80/'+cc.toLowerCase()+'.png';
+ im.onerror=()=>{fl.textContent=flag;fl.classList.add('emo')};fl.appendChild(im);
+ el.title='You are visiting from '+name;el.setAttribute('aria-label','You are visiting from '+name);el.hidden=false})();
 /* keep the address clean: imranjamshed.com, no index.html and no #section */
 (()=>{const clean=()=>{try{const p=location.pathname.replace(/\/index\.html$/,'/');if(location.hash||p!==location.pathname)history.replaceState(history.state,'',p+location.search)}catch(e){}};
  addEventListener('hashchange',()=>setTimeout(clean,0));
