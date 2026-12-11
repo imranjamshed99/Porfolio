@@ -2352,6 +2352,7 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .rnext>p{margin:0 0 18px;color:var(--mute);max-width:62ch}
 .rnext ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(max-width:640px){.rnext ul{grid-template-columns:1fr}}
+.rnext ul:has(>li:only-child){grid-template-columns:minmax(0,620px)}
 .rnext li{border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:6px;align-content:start}
 .rnext li b{font-weight:600}
 .rnext li span{color:var(--mute);font-size:15px;line-height:1.5}
