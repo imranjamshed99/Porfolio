@@ -1,5 +1,9 @@
 {
 const root=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* keep the address clean: imranjamshed.com, no index.html and no #section */
+(()=>{const clean=()=>{try{const p=location.pathname.replace(/\/index\.html$/,'/');if(location.hash||p!==location.pathname)history.replaceState(history.state,'',p+location.search)}catch(e){}};
+ addEventListener('hashchange',()=>setTimeout(clean,0));
+ if(location.hash)addEventListener('load',()=>setTimeout(clean,700),{once:true});else clean()})();
 const EMAIL='imranjamshed99@gmail.com';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
