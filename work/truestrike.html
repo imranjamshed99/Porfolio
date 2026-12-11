@@ -2335,6 +2335,13 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 .hero__role{margin-top:.5em}
 .hero__say{margin-top:34px;letter-spacing:-.008em;line-height:1.28}
 .hero__proof{margin-top:22px;line-height:1.6}
+/* case studies: at a glance */
+.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:clamp(18px,2.4vw,28px) 0 0;border-top:1px solid var(--line)}
+.glance>div{padding:16px 20px 0 0}
+.glance>div+div{padding-left:20px;border-left:1px solid var(--line)}
+.glance dt{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ts,var(--soft));margin-bottom:6px}
+.glance dd{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
+@media(max-width:860px){.glance{grid-template-columns:1fr}.glance>div{padding:14px 0 0}.glance>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:14px}}
 
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@400..800&display=swap" rel="stylesheet">
@@ -2359,7 +2366,7 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
   <div class="mode" role="group" aria-label="Reading mode"><button data-m="full" class="on">Full</button><button data-m="short">✦ 2-min</button></div>
   <ol><li><a href="#overview">Overview</a></li><li><a href="#impact">Impact</a></li><li><a href="#users">Users</a></li><li><a href="#research">Research</a></li><li><a href="#architecture">UX architecture</a></li><li><a href="#player">The product</a></li><li><a href="#decisions">Design decisions</a></li><li><a href="#before_after">Before <svg class="ar" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9M9 4.5 12.5 8 9 11.5"/></svg> after</a></li><li><a href="#features">Key features</a></li><li><a href="#ai">AI workflow</a></li><li><a href="#validation">Outcomes</a></li><li><a href="#design_system">Design system</a></li><li><a href="#branding">Logo &amp; branding</a></li><li><a href="#reflections">Reflections</a></li></ol></aside>
  <article>
-  <header class="cs-h"><img class="lg-l" src="../assets/truestrike/logo-light.png" alt="TrueStrike" style="width:170px;margin-bottom:26px"><img class="lg-d" src="../assets/truestrike/logo-dark.png" alt="TrueStrike" style="width:170px;margin-bottom:26px"><h1 style="view-transition-name:vt-title-truestrike">How I turned a connected padel concept into one product ecosystem</h1><p>Designing the relationship between players, coaches, performance data, video review and connected court technology.</p></header>
+  <header class="cs-h"><img class="lg-l" src="../assets/truestrike/logo-light.png" alt="TrueStrike" style="width:170px;margin-bottom:26px"><img class="lg-d" src="../assets/truestrike/logo-dark.png" alt="TrueStrike" style="width:170px;margin-bottom:26px"><h1 style="view-transition-name:vt-title-truestrike">How I turned a connected padel concept into one product ecosystem</h1><dl class="glance"><div><dt>The problem</dt><dd>Players and coaches juggled five tools that didn't share data: scores, video, chat and racket sensors.</dd></div><div><dt>My role</dt><dd>Lead product designer for the player app, coach web, admin console and the connected court.</dd></div><div><dt>The result</dt><dd>One review-to-drill flow replaced five coach tools. In testing, a drill was under 3 taps from a match summary.</dd></div></dl></header>
   <div class="cs-hero ts stage-r" style="view-transition-name:vt-media-truestrike"><div class="tsshot" aria-hidden="true">
  <i class="tsshot__glow"></i><svg class="tsshot__court" viewBox="0 0 1000 420" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2"><path d="M180 40 L820 40 L1000 420 L0 420 Z"/><path d="M500 40 L500 420"/><path d="M128 150 L872 150"/><path d="M60 300 L940 300"/><path d="M0 210 L1000 210" stroke-width="5" opacity=".9"/></svg>
  <img class="tsshot__logo" src="../assets/truestrike/logo-dark.png" alt="">
