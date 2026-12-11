@@ -2356,6 +2356,9 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 :root[data-ij=dark]{--soft:#7d7b74}
 .glance dt{color:var(--mute)}
 
+/* full-bleed covers: hide the old decorative court overlay */
+.cs-hero:has(.cs-cover)::before,.cs-hero:has(.cs-cover)::after,.case__img:has(.cs-cover)::before,.case__img:has(.cs-cover)::after{display:none}
+
 </style>
 </head><body data-page="home"><div class="shutter" id="shutter" aria-hidden="true"><i class="shutter__a"></i><i class="shutter__b"></i><span class="shutter__m"><b>M.Imran Jamshed</b><em></em><small>Senior Product Designer</small></span></div><header class="nav">
  <div class="wrap nav__in">
@@ -2410,16 +2413,7 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
    <dl class="kv"><dt>Company</dt><dd>Troon Technologies</dd><dt>Year</dt><dd>2025</dd><dt>Category</dt><dd>SportsTech · IoT · Mobile &amp; Web</dd></dl>
    <div class="case__act"><a class="btn solid" href="work/truestrike.html">View case study <span class="arr"><svg class="ar" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9M9 4.5 12.5 8 9 11.5"/></svg></span></a><a class="sum" href="work/truestrike.html#summary">✦ 2-min summary</a></div>
   </div>
-  <a class="case__img ts stage-r" style=";view-transition-name:vt-media-truestrike" href="work/truestrike.html" aria-label="TrueStrike case study"><div class="tsshot" aria-hidden="true">
- <i class="tsshot__glow"></i><svg class="tsshot__court" viewBox="0 0 1000 420" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2"><path d="M180 40 L820 40 L1000 420 L0 420 Z"/><path d="M500 40 L500 420"/><path d="M128 150 L872 150"/><path d="M60 300 L940 300"/><path d="M0 210 L1000 210" stroke-width="5" opacity=".9"/></svg>
- <img class="tsshot__logo" src="assets/truestrike/logo-dark.png" alt="">
- <div class="tsshot__desk L1"><i><b></b><b></b><b></b><em>coach.truestrike.io</em></i><img src="assets/truestrike/cw-review.webp" alt=""></div>
- <div class="tsshot__ph L2"><img src="assets/truestrike/pp-home.webp" alt=""></div>
- <div class="tsshot__chip c1 L3"><small>Padel score</small><b>87<span>/100</span></b><em><svg class="ar" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12.5v-9M4.5 7 8 3.5 11.5 7"/></svg> 1% this week</em></div>
- <div class="tsshot__chip c2 L4"><em class="ic ic-bt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l10 10-5 5V2l5 5L7 17"/></svg></em><span><b>SmartPadel Pro X</b>Connected · 87% battery</span></div>
- <div class="tsshot__chip c3 L4"><em class="ic ic-tg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg></em><span><b>Bandeja flagged</b>Drill: 50 cross-court Bandejas</span></div>
- <div class="tsshot__chip c4 L3"><em class="ic ic-rec"></em><span><b>Coach's Eye</b>11 comments on this rally</span></div>
-</div></a>
+  <a class="case__img ts stage-r" style=";view-transition-name:vt-media-truestrike" href="work/truestrike.html" aria-label="TrueStrike case study"><img class="cs-cover" src="assets/truestrike/cover.webp" alt="TrueStrike: player app, coach web app and stats"></a>
  </article><article class="case">
   <div class="case__info">
    <div class="case__top"><span>02 / 03</span><span class="pill">8 min read</span></div>
