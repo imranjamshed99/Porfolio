@@ -2503,19 +2503,22 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 
 <section class="sec" id="work">
  <div class="wrap">
-  <div class="sec-h"><h2>Selected work</h2><small>03 case studies</small></div>
+  <div class="sec-h"><h2>Selected work</h2><small data-total>03 case studies</small></div>
   <article class="case">
   <div class="case__info">
-   <div class="case__top"><span>01 / 03</span><span class="pill">12 min read</span></div>
+   <div class="case__top"><span data-no>01 / 03</span><span class="pill">12 min read</span></div>
    <h3 style="view-transition-name:vt-title-truestrike">TrueStrike</h3><p class="tag">Turning a connected padel concept into one product ecosystem</p>
    <div class="stat" data-count="150" data-pre="" data-suf="+" data-dec="0">150+</div><div class="stat-l">screens across player, coach and admin</div>
    <dl class="kv"><dt>Company</dt><dd>Troon Technologies</dd><dt>Year</dt><dd>2025</dd><dt>Category</dt><dd>SportsTech · IoT · Mobile &amp; Web</dd></dl>
    <div class="case__act"><a class="btn solid" href="work/truestrike.html">View case study <span class="arr"><svg class="ar" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9M9 4.5 12.5 8 9 11.5"/></svg></span></a><a class="sum" href="work/truestrike.html#summary">✦ 2-min summary</a></div>
   </div>
   <a class="case__img ts stage-r" style=";view-transition-name:vt-media-truestrike" href="work/truestrike.html" aria-label="TrueStrike case study"><img class="cs-cover" src="assets/truestrike/cover.webp" alt="TrueStrike: player app, coach web app and stats"></a>
- </article><article class="case">
+ </article>
+<!-- PASTE NEW CARD ON THE NEXT LINE -->
+
+<article class="case">
   <div class="case__info">
-   <div class="case__top"><span>02 / 03</span><span class="pill">8 min read</span></div>
+   <div class="case__top"><span data-no>02 / 03</span><span class="pill">8 min read</span></div>
    <h3 style="view-transition-name:vt-title-credential-ez">CredentialEZ</h3><p class="tag">A specialty-first credentials workspace for U.S. healthcare providers</p>
    <div class="stat" data-count="384" data-pre="" data-suf="" data-dec="0">384</div><div class="stat-l">high-fidelity screens across web, mobile web and admin</div>
    <dl class="kv"><dt>Company</dt><dd>Troon Technologies</dd><dt>Year</dt><dd>2025</dd><dt>Category</dt><dd>HealthTech · SaaS · Web &amp; Admin</dd></dl>
@@ -2533,7 +2536,7 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 </div></a>
  </article><article class="case">
   <div class="case__info">
-   <div class="case__top"><span>03 / 03</span><span class="pill">9 min read</span></div>
+   <div class="case__top"><span data-no>03 / 03</span><span class="pill">9 min read</span></div>
    <h3 style="view-transition-name:vt-title-rocx">RocX</h3><p class="tag">A carbon inset platform for enterprises and their suppliers</p>
    <div class="stat" data-count="170" data-pre="" data-suf="+" data-dec="0">170+</div><div class="stat-l">MVP screens across three portals</div>
    <dl class="kv"><dt>Company</dt><dd>Troon Technologies</dd><dt>Year</dt><dd>2024</dd><dt>Category</dt><dd>ClimateTech · B2B SaaS · Web</dd></dl>
@@ -2551,6 +2554,7 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 </div></a>
  </article>
  </div>
+<script>(function(){var c=document.querySelectorAll('#work .case'),p=function(n){return('0'+n).slice(-2)};c.forEach(function(e,i){var s=e.querySelector('[data-no]');if(s)s.textContent=p(i+1)+' / '+p(c.length)});var t=document.querySelector('#work [data-total]');if(t)t.textContent=p(c.length)+' case studies'})();</script>
 </section>
 
 <section class="sec" id="side-projects" style="padding-top:0">
