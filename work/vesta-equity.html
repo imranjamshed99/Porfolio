@@ -371,7 +371,7 @@ body.short [data-full]{display:none}
 .tldr small{color:var(--ts);font-size:11px;font-weight:600;letter-spacing:.06em}.tldr p{margin:6px 0 0;font-size:14px;line-height:1.55}
 ul.own{margin:0;padding-left:18px;line-height:1.8}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
-.tools span{border:1px dashed var(--soft);border-radius:30px;padding:6px 14px;font-size:13px;color:var(--mute);text-decoration:line-through;text-decoration-color:var(--ts)}
+.tools span{border:1px dashed var(--soft);border-radius:30px;padding:6px 14px;font-size:13px;color:var(--mute)}
 .dcs{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,3vw,44px);align-items:center;padding:28px 0;border-top:1px solid var(--line)}
 .dcs:first-child{border-top:0;padding-top:0}
 .dcs.rev{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}.dcs.rev .dcs__t{order:2}
@@ -456,6 +456,7 @@ table.kpi th{color:var(--mute);font-weight:500;font-size:12px}table.kpi td:first
 .sh h2{font-size:clamp(28px,2.9vw,42px);line-height:1.1;max-width:22ch}
 .blk .prose{max-width:40em}.blk .prose p{font-size:17px;line-height:1.75;color:var(--mute)}.blk .prose p:last-child{margin-bottom:0}
 .blk .prose+*{margin-top:clamp(28px,3vw,40px)}
+.cs .blk .sh:has(+.prose){margin-bottom:clamp(14px,1.3vw,18px)}.cs .blk .sub3:has(+.prose){margin-bottom:10px}
 .row2{padding:clamp(32px,3.4vw,48px) 0}.row2.first{border-top:0;padding-top:0}
 .row2 h3{font-size:17px;font-weight:600}
 .row2 p{color:var(--mute)}
