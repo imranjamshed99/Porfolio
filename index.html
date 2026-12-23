@@ -2460,7 +2460,15 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 
 
 /* slider lines and the in-progress chip */
-
+/* selected work lines, in the right margin beside the cards */
+#work>.wrap{position:relative}.wlines{position:absolute;right:0;top:90px;bottom:48px;width:clamp(18px,4vw,72px);pointer-events:none}
+.wlines>div{position:sticky;top:calc(50vh - 84px);display:grid;justify-items:center;gap:6px}
+.wlines button{pointer-events:auto;width:100%;max-width:36px;height:48px;padding:0;border:0;background:none;cursor:pointer;display:grid;justify-items:center}
+.wlines i{display:block;width:4px;height:100%;border-radius:4px;background:color-mix(in srgb,var(--ink) 24%,var(--bg));transition:background .3s}.wlines button:hover i{background:var(--mute)}
+.wlines button.on i{background:var(--pri)}:root[data-ij=light] .wlines button.on i{background:#9bb800}
+.wlines button:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:6px}
+.wlines span{margin-top:4px;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+@media(max-width:900px){.wlines>div{top:calc(50vh - 62px);gap:5px}.wlines button{height:38px}.wlines i{width:3px}.wlines span{display:none}}
 .wip{display:inline-flex;align-items:center;gap:9px;padding:9px 15px 9px 13px;border-radius:99px;background:rgba(14,18,14,.82);color:#fff;font:600 14px/1 Inter,sans-serif;white-space:nowrap}.wip::before{content:"";width:9px;height:9px;border-radius:50%;background:#8BE05A;animation:wip 2s ease-out infinite}@keyframes wip{0%{box-shadow:0 0 0 0 rgba(139,224,90,.6)}80%,100%{box-shadow:0 0 0 9px rgba(139,224,90,0)}}@media(prefers-reduced-motion:reduce){.wip::before{animation:none}}
 .case__img>.wip{position:absolute;top:18px;right:18px;z-index:3}@media(max-width:560px){.case__img>.wip{top:12px;right:12px;font-size:13px;padding:8px 12px}}
 
@@ -2494,18 +2502,6 @@ svg.ar{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none
 @media(min-width:561px) and (max-width:900px){.case__img.ts{min-height:0;aspect-ratio:1.55}}
 
 .case__img picture{display:contents}
-
-/* selected work: one case study at a time, slides sideways */
-.wrow{--sg:clamp(18px,4vw,72px);display:flex;margin-inline:calc(var(--sg)*-1);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;outline:0}.wrow::-webkit-scrollbar{display:none}
-html #work .wrow article.case{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;background:none;border:0;border-radius:0;box-shadow:none!important;margin:0;padding:6px var(--sg);grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);gap:clamp(28px,4.4vw,72px);align-items:center;opacity:1;transform:none}
-#work .case__info{padding-inline:0;will-change:transform,opacity}#work .case__img{border-radius:24px;will-change:transform}
-#work .wrow article.case:focus-within{outline:0}
-.wnav{display:flex;align-items:center;gap:18px}.wnav__n{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}.wnav__l{display:flex;gap:6px}
-.wnav__l button{width:44px;height:28px;padding:0;border:0;background:none;cursor:pointer;display:grid;align-items:center}
-.wnav__l i{display:block;height:4px;border-radius:4px;background:color-mix(in srgb,var(--ink) 24%,var(--bg));overflow:hidden}.wnav__l i::after{content:"";display:block;height:100%;border-radius:4px;background:var(--pri);transform-origin:0 50%;transform:scaleX(var(--f,0))}:root[data-ij=light] .wnav__l i::after{background:#9bb800}
-.wnav__l button:hover i{background:var(--mute)}.wnav__l button:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:6px}.wnav .arrows button:disabled{opacity:.35;cursor:default}
-@media(max-width:900px){html #work .wrow article.case{grid-template-columns:1fr;gap:4px;align-items:start;align-content:start}#work .case__img{border-radius:18px}}
-@media(max-width:560px){.wnav{gap:12px}.wnav__l button{width:30px}.wnav .arrows,.wnav__n{display:none}#work .sec-h{align-items:center;flex-wrap:nowrap}}
 </style>
 </head><body data-page="home"><div class="shutter" id="shutter" aria-hidden="true"><i class="shutter__a"></i><i class="shutter__b"></i><span class="shutter__m"><b>M.Imran Jamshed</b><em></em><small>Senior Product Designer</small></span></div><header class="nav">
  <div class="wrap nav__in">
@@ -2550,8 +2546,8 @@ html #work .wrow article.case{flex:0 0 100%;min-width:0;scroll-snap-align:start;
 
 <section class="sec" id="work">
  <div class="wrap">
-  <div class="sec-h"><h2>Selected work</h2><div class="wnav"><span class="wnav__n" id="wN" aria-hidden="true"></span><div class="wnav__l" id="wL" role="group" aria-label="Choose a case study"></div><div class="arrows"><button id="wPrev" type="button" aria-label="Previous case study"><svg class="ar" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 8h-9M7 4.5 3.5 8 7 11.5"/></svg></button><button id="wNext" type="button" aria-label="Next case study"><svg class="ar" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9M9 4.5 12.5 8 9 11.5"/></svg></button></div></div></div>
-  <div class="wrow" id="wrow" tabindex="-1">
+  <div class="wlines" id="wlines"></div>
+  <div class="sec-h"><h2>Selected work</h2><small data-total>03 case studies</small></div>
   <article class="case">
   <div class="case__info">
    <div class="case__top"><span data-no>01 / 03</span><span class="pill">12 min read</span></div>
@@ -2582,7 +2578,6 @@ html #work .wrow article.case{flex:0 0 100%;min-width:0;scroll-snap-align:start;
   </div>
   <a class="case__img ts stage-r" style="--ts:#5b5ff6;--ts-l:#38c8f8;--ts-d:#2a1f86;--stage-pat:radial-gradient(rgb(255 255 255/.16) 1.2px,transparent 1.6px) 0 0/22px 22px;view-transition-name:vt-media-credential-ez" href="work/credential-ez.html" aria-label="CredentialEZ case study"><img class="cs-cover czc" src="assets/credentialez/cover-wall.webp" alt="CredentialEZ: the web workspace, admin and phone screens around the brand card"></a>
  </article>
-  </div>
 </div>
 <script>(function(){var c=document.querySelectorAll('#work .case'),p=function(n){return('0'+n).slice(-2)};c.forEach(function(e,i){var s=e.querySelector('[data-no]');if(s)s.textContent=p(i+1)+' / '+p(c.length)});var t=document.querySelector('#work [data-total]');if(t)t.textContent=p(c.length)+' case studies'})();</script>
 </section>
@@ -2784,18 +2779,14 @@ const cio=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)ret
   const st=t=>{const p=Math.min(1,(t-t0)/1300),v=n*(1-Math.pow(1-p,3));el.textContent=pre+v.toFixed(d)+suf;if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)}),{threshold:.5});
 $$('[data-count]').forEach(el=>cio.observe(el));
 
-/* selected work: sideways carousel, lines fill as you move */
-{const R=$('#wrow'),C=$$('#wrow .case'),L=$('#wL'),N=$('#wN'),P=$('#wPrev'),X=$('#wNext'),n=C.length;
- if(R&&n>1){L.innerHTML=C.map((c,i)=>'<button type="button" aria-label="'+(i+1)+' of '+n+': '+c.querySelector('h3').textContent.trim()+'"><i></i></button>').join('');
-  const B=[...L.children],F=B.map(b=>b.firstChild),calm=matchMedia('(prefers-reduced-motion:reduce)');let q=0,cur=-1;
-  const go=i=>R.scrollTo({left:Math.max(0,Math.min(n-1,i))*R.clientWidth,behavior:calm.matches?'auto':'smooth'});
-  const paint=()=>{q=0;const w=R.clientWidth||1,x=R.scrollLeft/w,k=Math.round(x);
-   C.forEach((c,i)=>{const d=Math.max(-1,Math.min(1,i-x)),a=Math.abs(d),t=c.querySelector('.case__info'),m=c.querySelector('.case__img');F[i].style.setProperty('--f',Math.max(0,1-a).toFixed(3));if(calm.matches)return;
-    if(a<.002){t.style.transform=t.style.opacity=m.style.transform=''}else{t.style.transform='translate3d('+(d*90).toFixed(1)+'px,0,0)';t.style.opacity=Math.max(0,1-a*1.6).toFixed(3);m.style.transform='translate3d('+(-d*(1-a)*w*.14).toFixed(1)+'px,0,0) scale('+(1-a*.1).toFixed(4)+')'}});
-   if(k!==cur){cur=k;N.textContent=(k+1)+' / '+n;P.disabled=k===0;X.disabled=k===n-1;B.forEach((b,i)=>b.setAttribute('aria-pressed',i===k));C.forEach((c,i)=>{c.inert=i!==k})}};
-  B.forEach((b,i)=>b.addEventListener('click',()=>go(i)));P.addEventListener('click',()=>go(cur-1));X.addEventListener('click',()=>go(cur+1));
-  R.addEventListener('scroll',()=>{q=q||requestAnimationFrame(paint)},{passive:true});
-  let rs;addEventListener('resize',()=>{clearTimeout(rs);const k=cur;rs=setTimeout(()=>{R.scrollTo({left:k*R.clientWidth,behavior:'instant'});paint()},120)});paint()}}
+/* selected work: one line per case study, the lit one is on screen */
+{const C=$$('#work .case'),W=$('#wlines');
+ if(W&&C.length>1){const n=C.length;
+  W.innerHTML='<div role="group" aria-label="Choose a case study">'+C.map((c,i)=>'<button type="button" aria-label="'+(i+1)+' of '+n+': '+c.querySelector('h3').textContent.trim()+'"><i></i></button>').join('')+'<span aria-hidden="true"></span></div>';
+  const B=[...W.querySelectorAll('button')],T=W.querySelector('span');let q=0,on=-1;
+  const upd=()=>{q=0;const m=innerHeight/2;let k=0,d=1e9;C.forEach((c,i)=>{const r=c.getBoundingClientRect(),x=Math.abs((r.top+r.bottom)/2-m);if(x<d){d=x;k=i}});if(k===on)return;on=k;B.forEach((b,i)=>{b.classList.toggle('on',i===k);b.setAttribute('aria-pressed',i===k)});T.textContent=(k+1)+'/'+n};
+  B.forEach((b,i)=>b.addEventListener('click',()=>{const r=C[i].getBoundingClientRect();scrollTo({top:scrollY+r.top-Math.max(72,(innerHeight+56-r.height)/2),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+  addEventListener('scroll',()=>{q=q||requestAnimationFrame(upd)},{passive:true});addEventListener('resize',upd);upd()}}
 
 /* carousel */
 const rail=$('#rail');
